@@ -20,9 +20,9 @@
 | 序号 | 项目 | GitHub 展示链接 |
 | --- | --- | --- |
 | 005 | [供应商准入与绩效评价管理系统](https://github.com/shiyecoder/005-springboot-supplier-admission-performance) | [查看详情](https://github.com/shiyecoder/005-springboot-supplier-admission-performance) |
-| 006 | [企业采购询价比价与审批管理系统](catalog/business-01.md#p-006) | [查看详情](catalog/business-01.md#p-006) |
-| 007 | [制造企业质量异常与纠正措施管理系统](catalog/business-01.md#p-007) | [查看详情](catalog/business-01.md#p-007) |
-| 008 | [食品安全留样与检测管理系统](catalog/business-01.md#p-008) | [查看详情](catalog/business-01.md#p-008) |
+| 006 | [企业采购询价比价与审批管理系统](https://github.com/shiyecoder/006-springboot-enterprise-procurement-inquiry-price-comparison) | [查看详情](https://github.com/shiyecoder/006-springboot-enterprise-procurement-inquiry-price-comparison) |
+| 007 | [制造企业质量异常与纠正措施管理系统](https://github.com/shiyecoder/007-springboot-manufacturing-enterprise-quality-issue-corrective) | [查看详情](https://github.com/shiyecoder/007-springboot-manufacturing-enterprise-quality-issue-corrective) |
+| 008 | [食品安全留样与检测管理系统](https://github.com/shiyecoder/008-springboot-food-safety-sample-retention-detection) | [查看详情](https://github.com/shiyecoder/008-springboot-food-safety-sample-retention-detection) |
 | 009 | [农产品批次质量溯源管理系统](catalog/business-01.md#p-009) | [查看详情](catalog/business-01.md#p-009) |
 | 010 | [社区消防设施巡检与隐患整改系统](catalog/business-01.md#p-010) | [查看详情](catalog/business-01.md#p-010) |
 | 011 | [智慧园区访客预约与通行管理系统](catalog/business-01.md#p-011) | [查看详情](catalog/business-01.md#p-011) |
