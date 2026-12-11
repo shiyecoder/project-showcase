@@ -19,7 +19,7 @@
 
 | 序号 | 项目 | GitHub 展示链接 |
 | --- | --- | --- |
-| 005 | [供应商准入与绩效评价管理系统](catalog/business-01.md#p-005) | [查看详情](catalog/business-01.md#p-005) |
+| 005 | [供应商准入与绩效评价管理系统](https://github.com/shiyecoder/005-springboot-supplier-admission-performance) | [查看详情](https://github.com/shiyecoder/005-springboot-supplier-admission-performance) |
 | 006 | [企业采购询价比价与审批管理系统](catalog/business-01.md#p-006) | [查看详情](catalog/business-01.md#p-006) |
 | 007 | [制造企业质量异常与纠正措施管理系统](catalog/business-01.md#p-007) | [查看详情](catalog/business-01.md#p-007) |
 | 008 | [食品安全留样与检测管理系统](catalog/business-01.md#p-008) | [查看详情](catalog/business-01.md#p-008) |
