@@ -77,8 +77,8 @@
 | 061 | [生鲜果蔬社区团购系统](https://github.com/shiyecoder/061-springboot-fresh-community-group-buying) | [查看详情](https://github.com/shiyecoder/061-springboot-fresh-community-group-buying) |
 | 062 | [外卖点餐与骑手配送系统](https://github.com/shiyecoder/062-springboot-delivery) | [查看详情](https://github.com/shiyecoder/062-springboot-delivery) |
 | 063 | [网上书店与图书销售系统](https://github.com/shiyecoder/063-springboot-bookstore-library-sales) | [查看详情](https://github.com/shiyecoder/063-springboot-bookstore-library-sales) |
-| 064 | [母婴用品商城与会员营销系统](catalog/business-02.md#p-064) | [查看详情](catalog/business-02.md#p-064) |
-| 065 | [美妆护肤商城与试用装派发系统](catalog/business-02.md#p-065) | [查看详情](catalog/business-02.md#p-065) |
+| 064 | [母婴用品商城与会员营销系统](https://github.com/shiyecoder/064-springboot-maternal-mall-membership-marketing) | [查看详情](https://github.com/shiyecoder/064-springboot-maternal-mall-membership-marketing) |
+| 065 | [美妆护肤商城与试用装派发系统](https://github.com/shiyecoder/065-springboot-beauty-mall) | [查看详情](https://github.com/shiyecoder/065-springboot-beauty-mall) |
 | 067 | [农产品直销助农电商平台](catalog/business-03.md#p-067) | [查看详情](catalog/business-03.md#p-067) |
 | 068 | [跨境电商商品与订单管理系统](catalog/business-03.md#p-068) | [查看详情](catalog/business-03.md#p-068) |
 | 070 | [校园超市线上订货与自提系统](catalog/business-03.md#p-070) | [查看详情](catalog/business-03.md#p-070) |
