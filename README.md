@@ -1,143 +1,398 @@
-<div align="center">
-
 # 失业程序员 · 项目案例库
 
-**379 个项目，可按编号查找功能简介、技术栈和界面预览。**
+## 源码领取
 
-[查看 379 个项目](CATALOG.md) · [联系领取源码](GET-PROJECT.md) · [常见问题](FAQ.md) · [使用说明](NOTICE.md)
+通过微信或抖音联系我，发送 **项目编号 + 项目名称**，例如「领取项目 005，供应商准入与绩效评价管理系统」。源码、SQL 和配套文档可按项目免费领取，具体材料以回复为准。
 
-</div>
+| 微信 | 抖音 |
+| :---: | :---: |
+| <img src="assets/wechat-qr.png" width="160" alt="微信二维码"> | <img src="assets/douyin-qr.png" width="160" alt="抖音二维码"> |
+| 小新 | 失业程序员 · 抖音号 43682133214 |
 
-> **怎么领源码？** 选好项目后，通过 [领取页的微信或抖音](GET-PROJECT.md) 联系我，发送 **项目编号 + 项目名称**。例如 `领取项目 005，供应商准入与绩效评价管理系统`。可同时注明是否需要 SQL、运行说明或其他资料。
+[领取说明](GET-PROJECT.md) · [使用说明](NOTICE.md)
 
----
+## 项目列表
 
-## 这个仓库是什么
+共 379 个项目。点击项目名称或「查看详情」，可浏览功能简介、技术栈及已有截图。
 
-这是一个**项目索引仓库**。每个条目给出一段项目简介、所属技术方向、功能要点和真实界面截图，让你在没有源码的情况下也能判断：这个项目做什么业务、用了什么技术栈、界面是什么风格、值不值得进一步了解。
-
-选好之后，凭**项目编号**通过文末的联系方式领取对应的完整资料。
-
-> 仓库里放的是**介绍和预览**，不是源码。源码、SQL、功能文档、演示视频按项目单独提供。
-
-## 内容规模
-
-| 项目条目 | 界面预览 | 技术组合 | 详情页 |
-|---:|---:|---:|---:|
-| 379 | 122 张 | 14 种 | 14 页 |
-
-## 仓库里有什么，没有什么
-
-| 已公开 | 按需领取 |
-|---|---|
-| 项目名称与编号 | 完整源码（前端 + 后端） |
-| 技术方向与框架版本 | 数据库建表脚本与种子数据 |
-| 业务背景与功能要点 | 功能需求文档 / 系统设计文档 |
-| 界面截图预览 | 演示录屏视频 |
-| 分页索引与检索表 | 论文相关材料（需确认授权与脱敏） |
-
-## 项目分组
-
-按编号段分为三组，覆盖的场景和成熟度不同：
-
-| 编号段 | 分组 | 数量 | 典型项目 |
-|---|---|---:|---|
-| `005` – `073` | 业务管理项目 | 64 | 供应商准入、消防巡检、实习周报、客诉工单 |
-| `NEW-001` – `NEW-061` | 专题项目 | 59 | 在线问诊、社区团购、私教课程、旅拍交付 |
-| `A-001` – `A-256` | 综合项目 | 256 | 校园服务、电商交易、医疗健康、数据分析 |
-
-业务场景覆盖企业管理、校园教育、医疗健康、电商零售、社区生活、文旅体育、农业食品、物流仓储等方向。**相近题目可能属于不同版本**，领取时请同时发送编号和名称。
-
-## 技术栈分布
-
-| 技术组合 | 项目数 | 说明 |
-|---|---:|---|
-| Spring Boot + Vue | 290 | 主流方案，前后端分离，MySQL 数据库 |
-| Spring Boot（未细分前端） | 37 | 以管理后台为主，部分为小程序双端 |
-| Flask / Django / Python + Vue | 19 | Python 后端，多为数据分析、推荐类项目 |
-| 其他（纯 Vue / Java / SSM） | 25 | 见各项目详情页标注 |
-| 详见项目说明 | 8 | 详情页注明具体版本 |
-
-## 界面预览
-
-以下截图来自项目包内的实际运行界面，完整预览见各项目详情页。
-
-| 业务管理项目 | 专题项目 |
-|:--:|:--:|
-| ![005 供应商准入与绩效评价管理系统](assets/preview-005.png) | ![NEW-001 互联网医院在线问诊](assets/preview-NEW-001.png) |
-| **005** · 供应商准入与绩效评价管理系统 | **NEW-001** · 互联网医院在线问诊与处方流转 |
-| ![010 社区消防设施巡检与隐患整改系统](assets/preview-010.png) | ![NEW-022 社区团购团长管理](assets/preview-NEW-022.png) |
-| **010** · 社区消防设施巡检与隐患整改系统 | **NEW-022** · 社区团购团长管理与分佣结算 |
-
-更多界面见[总目录](CATALOG.md)，每个有截图的项目都会在详情页展示。
-
-## 怎么找到你需要的项目
-
-1. 打开 [**项目总目录 CATALOG.md**](CATALOG.md)。
-2. 用浏览器查找（`Ctrl + F` / `Cmd + F`）搜索关键词，比如「宠物」「选课」「推荐」「小程序」。
-3. 点进详情页，看项目简介、功能要点和界面截图。
-4. 记下**项目编号 + 项目名称**，按下面的方式联系领取。
-
-也可以直接看结构化数据 [PROJECTS.csv](PROJECTS.csv)，用 Excel 筛选技术方向。
-
----
-
-## 免费领取
-
-**项目学习资料按需免费领取，无需向第三方购买。**
-
-领取步骤：
-
-1. 在[总目录](CATALOG.md)确认项目编号与名称；
-2. 扫描下方二维码联系（抖音看主页，微信直接说明来意）；
-3. 发送格式：`领取项目 + 编号 + 项目名称`，例如：
-
-   ```
-   领取项目 005，供应商准入与绩效评价管理系统
-   ```
-
-4. 说明你需要的材料（源码 / 文档 / SQL / 演示视频），我会告知该项目实际具备哪些。
-
-<div align="center">
-
-### 扫码联系
-
-| <img src="assets/douyin-qr.png" width="280" alt="抖音二维码"> | <img src="assets/wechat-qr.png" width="280" alt="微信二维码"> |
-|:--:|:--:|
-| **抖音：失业程序员**<br>抖音号 `43682133214` | **微信：小新**<br>添加时请备注项目编号 |
-
-</div>
-
-无法识别二维码时，可在抖音直接搜索抖音号 **43682133214**。联系方式变化时以本仓库更新为准。
-
-## 领取前请先确认
-
-- 项目名称相似时，以**编号和实际版本**为准，不要只看标题。
-- 不同项目的材料完整度不同，可以逐项询问清单。
-- 免费分享资料**不包含**免费定制开发、远程部署或长期技术支持；相关服务如有提供会单独说明。
-- 请勿提供身份证、学号、真实业务数据库等与领取无关的个人信息。
-
-## 关于材料与使用范围
-
-本仓库为项目展示与文档索引，源码通过上述渠道按需提供。免费领取不等于获得任意转售、再分发或冒充原创的许可；具体使用范围以项目包内授权及第三方许可证为准。
-
-公开内容以简介、功能摘录和界面预览为主。完整论文、源码、SQL、配置、账户数据与批量交付包不随本展示仓库发布；涉及个人信息或第三方权利的材料，应在确认授权与脱敏后提供。
-
-项目用于学习和技术交流，文档中的功能目标不等于全部实现已经验证，也不构成生产环境适用性保证。论文相关材料仅用于研究方法和写作结构参考，请独立完成自己的学习与研究。
-
-## 目录
-
-| 页面 | 内容 |
-|---|---|
-| [CATALOG.md](CATALOG.md) | 379 个项目全量索引 |
-| [catalog/](catalog/README.md) | 分页详情：简介、功能要点、截图 |
-| [PROJECTS.csv](PROJECTS.csv) | 结构化数据，可筛选排序 |
-| [GET-PROJECT.md](GET-PROJECT.md) | 领取流程与识别官方入口 |
-| [FAQ.md](FAQ.md) | 常见问题 |
-| [NOTICE.md](NOTICE.md) | 使用与权利说明 |
-
-<div align="center">
-
-**[回到顶部](#失业程序员--项目案例库)**
-
-</div>
+| 序号 | 项目 | GitHub 展示链接 |
+| --- | --- | --- |
+| 005 | [供应商准入与绩效评价管理系统](catalog/business-01.md#p-005) | [查看详情](catalog/business-01.md#p-005) |
+| 006 | [企业采购询价比价与审批管理系统](catalog/business-01.md#p-006) | [查看详情](catalog/business-01.md#p-006) |
+| 007 | [制造企业质量异常与纠正措施管理系统](catalog/business-01.md#p-007) | [查看详情](catalog/business-01.md#p-007) |
+| 008 | [食品安全留样与检测管理系统](catalog/business-01.md#p-008) | [查看详情](catalog/business-01.md#p-008) |
+| 009 | [农产品批次质量溯源管理系统](catalog/business-01.md#p-009) | [查看详情](catalog/business-01.md#p-009) |
+| 010 | [社区消防设施巡检与隐患整改系统](catalog/business-01.md#p-010) | [查看详情](catalog/business-01.md#p-010) |
+| 011 | [智慧园区访客预约与通行管理系统](catalog/business-01.md#p-011) | [查看详情](catalog/business-01.md#p-011) |
+| 012 | [公共机构能耗抄表与节能分析系统](catalog/business-01.md#p-012) | [查看详情](catalog/business-01.md#p-012) |
+| 013 | [城乡垃圾清运调度与台账管理系统](catalog/business-01.md#p-013) | [查看详情](catalog/business-01.md#p-013) |
+| 014 | [城市井盖巡检与维修工单管理系统](catalog/business-01.md#p-014) | [查看详情](catalog/business-01.md#p-014) |
+| 015 | [河道巡查与水环境问题处置系统](catalog/business-01.md#p-015) | [查看详情](catalog/business-01.md#p-015) |
+| 016 | [古树名木养护档案管理系统](catalog/business-01.md#p-016) | [查看详情](catalog/business-01.md#p-016) |
+| 017 | [农田灌溉计划与用水统计系统](catalog/business-01.md#p-017) | [查看详情](catalog/business-01.md#p-017) |
+| 018 | [温室种植任务与农事记录管理系统](catalog/business-01.md#p-018) | [查看详情](catalog/business-01.md#p-018) |
+| 019 | [水产养殖批次与水质监测管理系统](catalog/business-01.md#p-019) | [查看详情](catalog/business-01.md#p-019) |
+| 020 | [农机作业派单与服务结算管理系统](catalog/business-01.md#p-020) | [查看详情](catalog/business-01.md#p-020) |
+| 021 | [高校勤工助学岗位与考勤管理系统](catalog/business-01.md#p-021) | [查看详情](catalog/business-01.md#p-021) |
+| 022 | [高校奖助学金申请与评审管理系统](catalog/business-01.md#p-022) | [查看详情](catalog/business-01.md#p-022) |
+| 023 | [学生请销假与晚归统计管理系统](catalog/business-01.md#p-023) | [查看详情](catalog/business-01.md#p-023) |
+| 024 | [大学生实习过程与周报管理系统](catalog/business-01.md#p-024) | [查看详情](catalog/business-01.md#p-024) |
+| 025 | [职业技能培训报名与证书管理系统](catalog/business-01.md#p-025) | [查看详情](catalog/business-01.md#p-025) |
+| 026 | [校内公共场地借用与审批管理系统](catalog/business-01.md#p-026) | [查看详情](catalog/business-01.md#p-026) |
+| 027 | [教师教研活动与成果管理系统](catalog/business-01.md#p-027) | [查看详情](catalog/business-01.md#p-027) |
+| 028 | [校友活动与捐赠项目管理系统](catalog/business-01.md#p-028) | [查看详情](catalog/business-01.md#p-028) |
+| 029 | [社区文化活动与志愿时长管理系统](catalog/business-01.md#p-029) | [查看详情](catalog/business-01.md#p-029) |
+| 030 | [公益物资捐赠与发放追踪系统](catalog/business-01.md#p-030) | [查看详情](catalog/business-01.md#p-030) |
+| 031 | [残障辅助器具借用与维护管理系统](catalog/business-01.md#p-031) | [查看详情](catalog/business-01.md#p-031) |
+| 032 | [养老机构膳食营养与用餐管理系统](catalog/business-01.md#p-032) | [查看详情](catalog/business-01.md#p-032) |
+| 034 | [医疗废物收集转运与交接管理系统](catalog/business-01.md#p-034) | [查看详情](catalog/business-01.md#p-034) |
+| 035 | [体检预约与报告领取管理系统](catalog/business-01.md#p-035) | [查看详情](catalog/business-01.md#p-035) |
+| 036 | [居民健康随访任务与风险分层系统](catalog/business-02.md#p-036) | [查看详情](catalog/business-02.md#p-036) |
+| 037 | [体育场馆预约与赛事排期管理系统](catalog/business-02.md#p-037) | [查看详情](catalog/business-02.md#p-037) |
+| 038 | [户外俱乐部活动报名与安全管理系统](catalog/business-02.md#p-038) | [查看详情](catalog/business-02.md#p-038) |
+| 039 | [艺术培训机构排课与课时消耗管理系统](catalog/business-02.md#p-039) | [查看详情](catalog/business-02.md#p-039) |
+| 040 | [乐器租赁与维修工单管理系统](catalog/business-02.md#p-040) | [查看详情](catalog/business-02.md#p-040) |
+| 041 | [非遗工坊课程预约与作品档案系统](catalog/business-02.md#p-041) | [查看详情](catalog/business-02.md#p-041) |
+| 042 | [沉浸式剧场场次预约与门店管理系统](catalog/business-02.md#p-042) | [查看详情](catalog/business-02.md#p-042) |
+| 043 | [露营地营位预约与物资租赁管理系统](catalog/business-02.md#p-043) | [查看详情](catalog/business-02.md#p-043) |
+| 044 | [民宿房态与保洁协同管理系统](catalog/business-02.md#p-044) | [查看详情](catalog/business-02.md#p-044) |
+| 045 | [汽车维修工单与配件领用管理系统](catalog/business-02.md#p-045) | [查看详情](catalog/business-02.md#p-045) |
+| 046 | [二手车检测评估与车辆档案管理系统](catalog/business-02.md#p-046) | [查看详情](catalog/business-02.md#p-046) |
+| 047 | [快递驿站出入库与滞留预警系统](catalog/business-02.md#p-047) | [查看详情](catalog/business-02.md#p-047) |
+| 048 | [物流车辆调度与运单跟踪管理系统](catalog/business-02.md#p-048) | [查看详情](catalog/business-02.md#p-048) |
+| 049 | [企业培训计划与学分管理系统](catalog/business-02.md#p-049) | [查看详情](catalog/business-02.md#p-049) |
+| 050 | [客诉工单与服务质量分析系统](catalog/business-02.md#p-050) | [查看详情](catalog/business-02.md#p-050) |
+| 051 | [校园二手物品交易平台](catalog/business-02.md#p-051) | [查看详情](catalog/business-02.md#p-051) |
+| 052 | [在线课程学习与考试系统](catalog/business-02.md#p-052) | [查看详情](catalog/business-02.md#p-052) |
+| 053 | [高校智能题库与错题本系统](catalog/business-02.md#p-053) | [查看详情](catalog/business-02.md#p-053) |
+| 054 | [毕业论文选题与过程管理系统](catalog/business-02.md#p-054) | [查看详情](catalog/business-02.md#p-054) |
+| 055 | [实验室安全准入与考核系统](catalog/business-02.md#p-055) | [查看详情](catalog/business-02.md#p-055) |
+| 056 | [学生社团活动与经费管理系统](catalog/business-02.md#p-056) | [查看详情](catalog/business-02.md#p-056) |
+| 057 | [校园宿舍报修与卫生检查系统](catalog/business-02.md#p-057) | [查看详情](catalog/business-02.md#p-057) |
+| 058 | [家校沟通与作业布置系统](catalog/business-02.md#p-058) | [查看详情](catalog/business-02.md#p-058) |
+| 059 | [考研自习室座位预约与学习打卡系统](catalog/business-02.md#p-059) | [查看详情](catalog/business-02.md#p-059) |
+| 060 | [编程课程作业提交与互评系统](catalog/business-02.md#p-060) | [查看详情](catalog/business-02.md#p-060) |
+| 061 | [生鲜果蔬社区团购系统](catalog/business-02.md#p-061) | [查看详情](catalog/business-02.md#p-061) |
+| 062 | [外卖点餐与骑手配送系统](catalog/business-02.md#p-062) | [查看详情](catalog/business-02.md#p-062) |
+| 063 | [网上书店与图书销售系统](catalog/business-02.md#p-063) | [查看详情](catalog/business-02.md#p-063) |
+| 064 | [母婴用品商城与会员营销系统](catalog/business-02.md#p-064) | [查看详情](catalog/business-02.md#p-064) |
+| 065 | [美妆护肤商城与试用装派发系统](catalog/business-02.md#p-065) | [查看详情](catalog/business-02.md#p-065) |
+| 067 | [农产品直销助农电商平台](catalog/business-03.md#p-067) | [查看详情](catalog/business-03.md#p-067) |
+| 068 | [跨境电商商品与订单管理系统](catalog/business-03.md#p-068) | [查看详情](catalog/business-03.md#p-068) |
+| 070 | [校园超市线上订货与自提系统](catalog/business-03.md#p-070) | [查看详情](catalog/business-03.md#p-070) |
+| 073 | [宠物领养与救助管理系统](catalog/business-03.md#p-073) | [查看详情](catalog/business-03.md#p-073) |
+| NEW-001 | [基于SpringBoot+Vue的互联网医院在线问诊与处方流转系统](catalog/new-01.md#p-new-001) | [查看详情](catalog/new-01.md#p-new-001) |
+| NEW-002 | [基于SpringBoot+Vue的社区家庭医生签约与随访管理系统](catalog/new-01.md#p-new-002) | [查看详情](catalog/new-01.md#p-new-002) |
+| NEW-003 | [基于SpringBoot+Vue的康复训练计划与效果评估系统](catalog/new-01.md#p-new-003) | [查看详情](catalog/new-01.md#p-new-003) |
+| NEW-004 | [基于SpringBoot+Vue的中医理疗馆预约与疗程管理系统](catalog/new-01.md#p-new-004) | [查看详情](catalog/new-01.md#p-new-004) |
+| NEW-005 | [基于SpringBoot+Vue的口腔诊所诊疗与复诊提醒系统](catalog/new-01.md#p-new-005) | [查看详情](catalog/new-01.md#p-new-005) |
+| NEW-006 | [基于SpringBoot+Vue的体检报告解读与健康风险预警系统](catalog/new-01.md#p-new-006) | [查看详情](catalog/new-01.md#p-new-006) |
+| NEW-007 | [基于SpringBoot+Vue的疫苗预约与接种追溯系统](catalog/new-01.md#p-new-007) | [查看详情](catalog/new-01.md#p-new-007) |
+| NEW-008 | [基于SpringBoot+Vue的安宁疗护志愿者服务管理系统](catalog/new-01.md#p-new-008) | [查看详情](catalog/new-01.md#p-new-008) |
+| NEW-009 | [基于SpringBoot+Vue的母婴护理月嫂派单与评价系统](catalog/new-01.md#p-new-009) | [查看详情](catalog/new-01.md#p-new-009) |
+| NEW-010 | [基于SpringBoot+Vue的慢病用药提醒与依从性分析系统](catalog/new-01.md#p-new-010) | [查看详情](catalog/new-01.md#p-new-010) |
+| NEW-011 | [基于SpringBoot+Vue的研学旅行课程与安全保障管理系统](catalog/new-01.md#p-new-011) | [查看详情](catalog/new-01.md#p-new-011) |
+| NEW-012 | [基于SpringBoot+Vue的幼儿园家园共育与成长档案系统](catalog/new-01.md#p-new-012) | [查看详情](catalog/new-01.md#p-new-012) |
+| NEW-013 | [基于SpringBoot+Vue的素质教育机构排课与消课系统](catalog/new-01.md#p-new-013) | [查看详情](catalog/new-01.md#p-new-013) |
+| NEW-014 | [基于SpringBoot+Vue的职业资格考证报名与题库训练系统](catalog/new-01.md#p-new-014) | [查看详情](catalog/new-01.md#p-new-014) |
+| NEW-015 | [基于SpringBoot+Vue的校企合作实习管理与过程考核系统](catalog/new-01.md#p-new-015) | [查看详情](catalog/new-01.md#p-new-015) |
+| NEW-016 | [基于SpringBoot+Vue的高校实验室安全准入与危化品管理系统](catalog/new-01.md#p-new-016) | [查看详情](catalog/new-01.md#p-new-016) |
+| NEW-017 | [基于SpringBoot+Vue的中小学课后服务选课与经费管理系统](catalog/new-01.md#p-new-017) | [查看详情](catalog/new-01.md#p-new-017) |
+| NEW-018 | [基于SpringBoot+Vue的在线一对一辅导匹配与课堂质量监控系统](catalog/new-01.md#p-new-018) | [查看详情](catalog/new-01.md#p-new-018) |
+| NEW-019 | [基于SpringBoot+Vue的教师职称评审材料流转与打分系统](catalog/new-01.md#p-new-019) | [查看详情](catalog/new-01.md#p-new-019) |
+| NEW-020 | [基于SpringBoot+Vue的校园心理预警与危机干预系统](catalog/new-01.md#p-new-020) | [查看详情](catalog/new-01.md#p-new-020) |
+| NEW-021 | [基于SpringBoot+Vue的即时零售门店拣货与骑手调度系统](catalog/new-01.md#p-new-021) | [查看详情](catalog/new-01.md#p-new-021) |
+| NEW-022 | [基于SpringBoot+Vue的社区团购团长管理与分佣结算系统](catalog/new-01.md#p-new-022) | [查看详情](catalog/new-01.md#p-new-022) |
+| NEW-023 | [基于SpringBoot+Vue的预制菜订购与冷链配送追溯系统](catalog/new-01.md#p-new-023) | [查看详情](catalog/new-01.md#p-new-023) |
+| NEW-024 | [基于SpringBoot+Vue的二手奢侈品鉴定与寄售交易系统](catalog/new-01.md#p-new-024) | [查看详情](catalog/new-01.md#p-new-024) |
+| NEW-025 | [基于SpringBoot+Vue的潮玩盲盒抽盒与库存盲池管理系统](catalog/new-01.md#p-new-025) | [查看详情](catalog/new-01.md#p-new-025) |
+| NEW-026 | [基于SpringBoot+Vue的直播电商选品与达人合作管理系统](catalog/new-01.md#p-new-026) | [查看详情](catalog/new-01.md#p-new-026) |
+| NEW-027 | [基于SpringBoot+Vue的跨境电商多店铺订单与报关管理系统](catalog/new-01.md#p-new-027) | [查看详情](catalog/new-01.md#p-new-027) |
+| NEW-028 | [基于SpringBoot+Vue的生鲜门店损耗管理与智能补货系统](catalog/new-01.md#p-new-028) | [查看详情](catalog/new-01.md#p-new-028) |
+| NEW-029 | [基于SpringBoot+Vue的会员储值与积分营销系统](catalog/new-01.md#p-new-029) | [查看详情](catalog/new-01.md#p-new-029) |
+| NEW-030 | [基于SpringBoot+Vue的退货换货逆向物流管理系统](catalog/new-01.md#p-new-030) | [查看详情](catalog/new-01.md#p-new-030) |
+| NEW-031 | [基于SpringBoot+Vue的家政服务派单与人员信用管理系统](catalog/new-02.md#p-new-031) | [查看详情](catalog/new-02.md#p-new-031) |
+| NEW-032 | [基于SpringBoot+Vue的上门维修工单与备件管理系统](catalog/new-02.md#p-new-032) | [查看详情](catalog/new-02.md#p-new-032) |
+| NEW-033 | [基于SpringBoot+Vue的干洗连锁收衣取衣与洗涤追溯系统](catalog/new-02.md#p-new-033) | [查看详情](catalog/new-02.md#p-new-033) |
+| NEW-034 | [基于SpringBoot+Vue的宠物殡葬与纪念服务管理系统](catalog/new-02.md#p-new-034) | [查看详情](catalog/new-02.md#p-new-034) |
+| NEW-035 | [基于SpringBoot+Vue的婚庆策划流程与供应商协同系统](catalog/new-02.md#p-new-035) | [查看详情](catalog/new-02.md#p-new-035) |
+| NEW-036 | [基于SpringBoot+Vue的旅拍预约与修片交付管理系统](catalog/new-02.md#p-new-036) | [查看详情](catalog/new-02.md#p-new-036) |
+| NEW-037 | [基于SpringBoot+Vue的露营营地预订与装备租赁系统](catalog/new-02.md#p-new-037) | [查看详情](catalog/new-02.md#p-new-037) |
+| NEW-038 | [基于SpringBoot+Vue的房车租赁与营地水电桩管理系统](catalog/new-02.md#p-new-038) | [查看详情](catalog/new-02.md#p-new-038) |
+| NEW-039 | [基于SpringBoot+Vue的代驾订单调度与司机安全管理系统](catalog/new-02.md#p-new-039) | [查看详情](catalog/new-02.md#p-new-039) |
+| NEW-040 | [基于SpringBoot+Vue的汽车美容连锁会员与工位预约系统](catalog/new-02.md#p-new-040) | [查看详情](catalog/new-02.md#p-new-040) |
+| NEW-041 | [基于SpringBoot+Vue的非遗手工艺体验课程与作品展销系统](catalog/new-02.md#p-new-041) | [查看详情](catalog/new-02.md#p-new-041) |
+| NEW-042 | [基于SpringBoot+Vue的红色旅游研学路线与讲解预约系统](catalog/new-02.md#p-new-042) | [查看详情](catalog/new-02.md#p-new-042) |
+| NEW-043 | [基于SpringBoot+Vue的博物馆数字藏品与线上展厅系统](catalog/new-02.md#p-new-043) | [查看详情](catalog/new-02.md#p-new-043) |
+| NEW-044 | [基于SpringBoot+Vue的景区智慧导览与语音讲解系统](catalog/new-02.md#p-new-044) | [查看详情](catalog/new-02.md#p-new-044) |
+| NEW-045 | [基于SpringBoot+Vue的民宿房态与周边玩乐推荐系统](catalog/new-02.md#p-new-045) | [查看详情](catalog/new-02.md#p-new-045) |
+| NEW-046 | [基于SpringBoot+Vue的演出票务实名核销与入场检票系统](catalog/new-02.md#p-new-046) | [查看详情](catalog/new-02.md#p-new-046) |
+| NEW-047 | [基于SpringBoot+Vue的茶文化旅游体验与茶园认养系统](catalog/new-02.md#p-new-047) | [查看详情](catalog/new-02.md#p-new-047) |
+| NEW-048 | [基于SpringBoot+Vue的乡村民宿联盟分销与结算系统](catalog/new-02.md#p-new-048) | [查看详情](catalog/new-02.md#p-new-048) |
+| NEW-049 | [基于SpringBoot+Vue的城市漫步路线共创与打卡系统](catalog/new-02.md#p-new-049) | [查看详情](catalog/new-02.md#p-new-049) |
+| NEW-050 | [基于SpringBoot+Vue的旅拍素材版权登记与授权系统](catalog/new-02.md#p-new-050) | [查看详情](catalog/new-02.md#p-new-050) |
+| NEW-051 | [基于SpringBoot+Vue的健身房私教课程与体测档案系统](catalog/new-02.md#p-new-051) | [查看详情](catalog/new-02.md#p-new-051) |
+| NEW-052 | [基于SpringBoot+Vue的瑜伽馆约课与会员卡管理系统](catalog/new-02.md#p-new-052) | [查看详情](catalog/new-02.md#p-new-052) |
+| NEW-053 | [基于SpringBoot+Vue的飞盘俱乐部活动组织与组队系统](catalog/new-02.md#p-new-053) | [查看详情](catalog/new-02.md#p-new-053) |
+| NEW-054 | [基于SpringBoot+Vue的骑行俱乐部路线规划与安全打卡系统](catalog/new-02.md#p-new-054) | [查看详情](catalog/new-02.md#p-new-054) |
+| NEW-055 | [基于SpringBoot+Vue的马拉松赛事报名与成绩证书系统](catalog/new-02.md#p-new-055) | [查看详情](catalog/new-02.md#p-new-055) |
+| NEW-056 | [基于SpringBoot+Vue的滑雪场雪票与装备租赁系统](catalog/new-02.md#p-new-056) | [查看详情](catalog/new-02.md#p-new-056) |
+| NEW-058 | [基于SpringBoot+Vue的青少年体育培训考级与成长档案系统](catalog/new-02.md#p-new-058) | [查看详情](catalog/new-02.md#p-new-058) |
+| NEW-059 | [基于SpringBoot+Vue的电竞馆机位预约与赛事组织系统](catalog/new-02.md#p-new-059) | [查看详情](catalog/new-02.md#p-new-059) |
+| NEW-061 | [基于SpringBoot+Vue的企业费用报销与预算控制系统](catalog/new-02.md#p-new-061) | [查看详情](catalog/new-02.md#p-new-061) |
+| A-001 | [基于Django+Spark的医药数据分析系统的设计与实现](catalog/archive-01.md#p-a-001) | [查看详情](catalog/archive-01.md#p-a-001) |
+| A-002 | [基于Django+Vue的专业课程考研互助平台的设计与实现](catalog/archive-01.md#p-a-002) | [查看详情](catalog/archive-01.md#p-a-002) |
+| A-003 | [基于Django+Vue的个性化阅读推荐与可视化分析系统](catalog/archive-01.md#p-a-003) | [查看详情](catalog/archive-01.md#p-a-003) |
+| A-004 | [基于Django+Vue的天气查询与预警提示系统设计](catalog/archive-01.md#p-a-004) | [查看详情](catalog/archive-01.md#p-a-004) |
+| A-005 | [基于Django+Vue的毕业生就业数据分析管理可视化系统的设计与实现](catalog/archive-01.md#p-a-005) | [查看详情](catalog/archive-01.md#p-a-005) |
+| A-006 | [基于Django+Vue的篮球赛事管理](catalog/archive-01.md#p-a-006) | [查看详情](catalog/archive-01.md#p-a-006) |
+| A-007 | [基于Django+Vue的能源管理与需求响应系统设计与实现](catalog/archive-01.md#p-a-007) | [查看详情](catalog/archive-01.md#p-a-007) |
+| A-008 | [基于FastAPI+Vue的Webshell检测平台的设计与实现](catalog/archive-01.md#p-a-008) | [查看详情](catalog/archive-01.md#p-a-008) |
+| A-009 | [基于fastapi+vue的在线音乐网站](catalog/archive-01.md#p-a-009) | [查看详情](catalog/archive-01.md#p-a-009) |
+| A-010 | [基于FastAPI+Vue的本地文档智能问答系统的设计与实现](catalog/archive-01.md#p-a-010) | [查看详情](catalog/archive-01.md#p-a-010) |
+| A-011 | [基于FastAPI+Vue的毕业论文选题智能推荐系统的设计与实现](catalog/archive-01.md#p-a-011) | [查看详情](catalog/archive-01.md#p-a-011) |
+| A-012 | [基于FastAPI+Vue的短视频生成平台的设计与实现](catalog/archive-01.md#p-a-012) | [查看详情](catalog/archive-01.md#p-a-012) |
+| A-013 | [基于Flask+Vue的中学生行为数据可视化分析系统设计与实现](catalog/archive-01.md#p-a-013) | [查看详情](catalog/archive-01.md#p-a-013) |
+| A-014 | [基于Flask+Vue的大学生心理健康助手系统设计与实现](catalog/archive-01.md#p-a-014) | [查看详情](catalog/archive-01.md#p-a-014) |
+| A-015 | [基于Flask+Vue的学生成绩分析系统设计与实现](catalog/archive-01.md#p-a-015) | [查看详情](catalog/archive-01.md#p-a-015) |
+| A-016 | [基于Flask+Vue的校园二手物品交易平台的设计与实现](catalog/archive-01.md#p-a-016) | [查看详情](catalog/archive-01.md#p-a-016) |
+| A-017 | [基于Flask+Vue的校园闲置资源回收系统](catalog/archive-01.md#p-a-017) | [查看详情](catalog/archive-01.md#p-a-017) |
+| A-018 | [基于Flask+Vue的电影推荐](catalog/archive-01.md#p-a-018) | [查看详情](catalog/archive-01.md#p-a-018) |
+| A-019 | [基于Flask+Vue的电影推荐系统的设计与实现](catalog/archive-01.md#p-a-019) | [查看详情](catalog/archive-01.md#p-a-019) |
+| A-020 | [基于Flask+Vue的癌症数据分析与可视化系统](catalog/archive-01.md#p-a-020) | [查看详情](catalog/archive-01.md#p-a-020) |
+| A-021 | [基于Flask+Vue的短视频联合推荐与评分预测](catalog/archive-01.md#p-a-021) | [查看详情](catalog/archive-01.md#p-a-021) |
+| A-022 | [基于Flask+Vue的社区养老服务数据分析系统的设计与实现](catalog/archive-01.md#p-a-022) | [查看详情](catalog/archive-01.md#p-a-022) |
+| A-023 | [基于Flask+Vue的车企客户流失预测系统的设计与实现](catalog/archive-01.md#p-a-023) | [查看详情](catalog/archive-01.md#p-a-023) |
+| A-024 | [基于Flask+Vue的面向AI Agent探测式负载的区块链](catalog/archive-01.md#p-a-024) | [查看详情](catalog/archive-01.md#p-a-024) |
+| A-025 | [基于Flask+微信小程序的校园二手物品交易Web小程序设计与实现](catalog/archive-01.md#p-a-025) | [查看详情](catalog/archive-01.md#p-a-025) |
+| A-026 | [基于Flask+微信小程序的社区生活便民互助平台设计与实现](catalog/archive-01.md#p-a-026) | [查看详情](catalog/archive-01.md#p-a-026) |
+| A-027 | [基于Flask的京东电商手机销售数据分析系统设计与实现](catalog/archive-01.md#p-a-027) | [查看详情](catalog/archive-01.md#p-a-027) |
+| A-028 | [基于Flask的博客网站设计与实现](catalog/archive-01.md#p-a-028) | [查看详情](catalog/archive-01.md#p-a-028) |
+| A-029 | [基于Flask的高唐县医院药房取药管理平台的设计与实现](catalog/archive-01.md#p-a-029) | [查看详情](catalog/archive-01.md#p-a-029) |
+| A-030 | [基于html5的旅游信息管理系统的设计与实现](catalog/archive-01.md#p-a-030) | [查看详情](catalog/archive-01.md#p-a-030) |
+| A-031 | [基于HTML5的森林环保](catalog/archive-02.md#p-a-031) | [查看详情](catalog/archive-02.md#p-a-031) |
+| A-032 | [基于JavaWeb+Vue的企业办公用品申领管理系统设计与实现](catalog/archive-02.md#p-a-032) | [查看详情](catalog/archive-02.md#p-a-032) |
+| A-033 | [基于JavaWeb+Vue的医疗器械销售管理系统的设计](catalog/archive-02.md#p-a-033) | [查看详情](catalog/archive-02.md#p-a-033) |
+| A-034 | [基于JavaWeb+Vue的宠物领养管理系统的设计与实现](catalog/archive-02.md#p-a-034) | [查看详情](catalog/archive-02.md#p-a-034) |
+| A-035 | [基于JavaWeb的多角色协同的汽车文化交易平台的设计与实现](catalog/archive-02.md#p-a-035) | [查看详情](catalog/archive-02.md#p-a-035) |
+| A-036 | [基于JavaWeb的学生公寓管理系统的设计与实现](catalog/archive-02.md#p-a-036) | [查看详情](catalog/archive-02.md#p-a-036) |
+| A-037 | [基于JavaWeb的教育督导管理系统的设计与实现](catalog/archive-02.md#p-a-037) | [查看详情](catalog/archive-02.md#p-a-037) |
+| A-038 | [基于JavaWeb的电车充电桩管理系统的设计与实现](catalog/archive-02.md#p-a-038) | [查看详情](catalog/archive-02.md#p-a-038) |
+| A-039 | [基于JavaWeb的社区高血压慢性病健康管理系统设计与实现](catalog/archive-02.md#p-a-039) | [查看详情](catalog/archive-02.md#p-a-039) |
+| A-040 | [基于JavaWeb的高校实验室管理系统的设计与实现](catalog/archive-02.md#p-a-040) | [查看详情](catalog/archive-02.md#p-a-040) |
+| A-041 | [基于PHP的企业人事信息管理系统](catalog/archive-02.md#p-a-041) | [查看详情](catalog/archive-02.md#p-a-041) |
+| A-042 | [基于PHP的博物馆管理系统](catalog/archive-02.md#p-a-042) | [查看详情](catalog/archive-02.md#p-a-042) |
+| A-043 | [基于Python+PHP+Vue的垃圾分类查询与知识普及平台的设计与实现](catalog/archive-02.md#p-a-043) | [查看详情](catalog/archive-02.md#p-a-043) |
+| A-044 | [基于Python+PHP+微信小程序的农产品在线销售与微信小程序管理系统](catalog/archive-02.md#p-a-044) | [查看详情](catalog/archive-02.md#p-a-044) |
+| A-045 | [基于Python+微信小程序的慢性病患者健康管理系统的设计与实现](catalog/archive-02.md#p-a-045) | [查看详情](catalog/archive-02.md#p-a-045) |
+| A-046 | [基于Python的商品房优选系统分析研究](catalog/archive-02.md#p-a-046) | [查看详情](catalog/archive-02.md#p-a-046) |
+| A-047 | [基于Spring Boot传媒公司员工管理系统的设计与实现](catalog/archive-02.md#p-a-047) | [查看详情](catalog/archive-02.md#p-a-047) |
+| A-048 | [基于SpringBoot+uni-app+微信小程序的蛋糕店微信小程序的设计与开发](catalog/archive-02.md#p-a-048) | [查看详情](catalog/archive-02.md#p-a-048) |
+| A-049 | [基于SpringBoot+uni-app的赛事助手](catalog/archive-02.md#p-a-049) | [查看详情](catalog/archive-02.md#p-a-049) |
+| A-050 | [基于SpringBoot+Vue家具定制平台的设计与实现](catalog/archive-02.md#p-a-050) | [查看详情](catalog/archive-02.md#p-a-050) |
+| A-051 | [基于SpringBoot+Vue的BS架构的校园智慧报修系统](catalog/archive-02.md#p-a-051) | [查看详情](catalog/archive-02.md#p-a-051) |
+| A-052 | [基于SpringBoot+vue的web端大学生健康打卡与运动管理系统](catalog/archive-02.md#p-a-052) | [查看详情](catalog/archive-02.md#p-a-052) |
+| A-053 | [基于SpringBoot+Vue的个人健康信息管理系统的设计与实现](catalog/archive-02.md#p-a-053) | [查看详情](catalog/archive-02.md#p-a-053) |
+| A-054 | [基于SpringBoot+Vue的个性化旅游路线推荐系统的设计与实现](catalog/archive-02.md#p-a-054) | [查看详情](catalog/archive-02.md#p-a-054) |
+| A-055 | [基于SpringBoot+Vue的个性化自习室座位预约系统](catalog/archive-02.md#p-a-055) | [查看详情](catalog/archive-02.md#p-a-055) |
+| A-056 | [基于SpringBoot+Vue的中国男子篮球职业联赛数据采集分析系统的设计与实现](catalog/archive-02.md#p-a-056) | [查看详情](catalog/archive-02.md#p-a-056) |
+| A-057 | [基于SpringBoot+Vue的临期食品监管平台设计](catalog/archive-02.md#p-a-057) | [查看详情](catalog/archive-02.md#p-a-057) |
+| A-058 | [基于SpringBoot+Vue的书画文化宣传网站的设计与实现](catalog/archive-02.md#p-a-058) | [查看详情](catalog/archive-02.md#p-a-058) |
+| A-059 | [基于SpringBoot+Vue的亲子摄影预约管理系统设计与实现](catalog/archive-02.md#p-a-059) | [查看详情](catalog/archive-02.md#p-a-059) |
+| A-060 | [基于SpringBoot+Vue的人工智能通识课在线学习平台](catalog/archive-02.md#p-a-060) | [查看详情](catalog/archive-02.md#p-a-060) |
+| A-061 | [基于SpringBoot+Vue的仓储管理系统WMS的设计与实现](catalog/archive-03.md#p-a-061) | [查看详情](catalog/archive-03.md#p-a-061) |
+| A-062 | [基于SpringBoot+Vue的企业仓储管理系统](catalog/archive-03.md#p-a-062) | [查看详情](catalog/archive-03.md#p-a-062) |
+| A-063 | [基于SpringBoot+Vue的企业合规智能审查系统设计与实现](catalog/archive-03.md#p-a-063) | [查看详情](catalog/archive-03.md#p-a-063) |
+| A-064 | [基于SpringBoot+Vue的企业员工智能信息交流平台的设计与实现](catalog/archive-03.md#p-a-064) | [查看详情](catalog/archive-03.md#p-a-064) |
+| A-065 | [基于SpringBoot+Vue的企业级通用权限管理系统的设计与开发](catalog/archive-03.md#p-a-065) | [查看详情](catalog/archive-03.md#p-a-065) |
+| A-066 | [基于SpringBoot+Vue的企业设备信息维护系统](catalog/archive-03.md#p-a-066) | [查看详情](catalog/archive-03.md#p-a-066) |
+| A-067 | [基于SpringBoot+Vue的企业进销存管理系统的设计与实现](catalog/archive-03.md#p-a-067) | [查看详情](catalog/archive-03.md#p-a-067) |
+| A-068 | [基于SpringBoot+Vue的住宅小区物业管理系统设计与](catalog/archive-03.md#p-a-068) | [查看详情](catalog/archive-03.md#p-a-068) |
+| A-069 | [基于SpringBoot+Vue的关于王者荣耀游戏论坛的网站管理系统](catalog/archive-03.md#p-a-069) | [查看详情](catalog/archive-03.md#p-a-069) |
+| A-070 | [基于SpringBoot+Vue的养殖基地出租管理系统的设计与实现](catalog/archive-03.md#p-a-070) | [查看详情](catalog/archive-03.md#p-a-070) |
+| A-071 | [基于SpringBoot+Vue的养生保健信息交流论坛的设计与实现](catalog/archive-03.md#p-a-071) | [查看详情](catalog/archive-03.md#p-a-071) |
+| A-072 | [基于springboot+vue的写作助手的设计与实现](catalog/archive-03.md#p-a-072) | [查看详情](catalog/archive-03.md#p-a-072) |
+| A-073 | [基于SpringBoot+Vue的农产品管理系统的设计与实现](catalog/archive-03.md#p-a-073) | [查看详情](catalog/archive-03.md#p-a-073) |
+| A-074 | [基于SpringBoot+Vue的农产品销售系统](catalog/archive-03.md#p-a-074) | [查看详情](catalog/archive-03.md#p-a-074) |
+| A-075 | [基于SpringBoot+Vue的医院信息管理系统的设计与实现](catalog/archive-03.md#p-a-075) | [查看详情](catalog/archive-03.md#p-a-075) |
+| A-076 | [基于SpringBoot+Vue的医院后勤保障服务系统设计与开发](catalog/archive-03.md#p-a-076) | [查看详情](catalog/archive-03.md#p-a-076) |
+| A-077 | [基于SpringBoot+Vue的博物馆文物管理系统设计与实现](catalog/archive-03.md#p-a-077) | [查看详情](catalog/archive-03.md#p-a-077) |
+| A-078 | [基于SpringBoot+Vue的博物馆线上数字化展示](catalog/archive-03.md#p-a-078) | [查看详情](catalog/archive-03.md#p-a-078) |
+| A-079 | [基于SpringBoot+Vue的周边交易系统的设计与实现](catalog/archive-03.md#p-a-079) | [查看详情](catalog/archive-03.md#p-a-079) |
+| A-080 | [基于SpringBoot+Vue的咖啡店管理系统的设计与实现](catalog/archive-03.md#p-a-080) | [查看详情](catalog/archive-03.md#p-a-080) |
+| A-081 | [基于SpringBoot+Vue的咖啡馆管理系统](catalog/archive-03.md#p-a-081) | [查看详情](catalog/archive-03.md#p-a-081) |
+| A-082 | [基于SpringBoot+Vue的商超进销存信息管理系统设计](catalog/archive-03.md#p-a-082) | [查看详情](catalog/archive-03.md#p-a-082) |
+| A-083 | [基于SpringBoot+Vue的喀什好物——喀什特产数字化展示与推广网站设计与实现](catalog/archive-03.md#p-a-083) | [查看详情](catalog/archive-03.md#p-a-083) |
+| A-084 | [基于SpringBoot+Vue的图书管理系统](catalog/archive-03.md#p-a-084) | [查看详情](catalog/archive-03.md#p-a-084) |
+| A-085 | [基于SpringBoot+Vue的图书馆占座行为举报与巡查系统设计与实现](catalog/archive-03.md#p-a-085) | [查看详情](catalog/archive-03.md#p-a-085) |
+| A-086 | [基于SpringBoot+vue的在线商城系统的设计与实现](catalog/archive-03.md#p-a-086) | [查看详情](catalog/archive-03.md#p-a-086) |
+| A-087 | [基于SpringBoot+Vue的在线点餐系统](catalog/archive-03.md#p-a-087) | [查看详情](catalog/archive-03.md#p-a-087) |
+| A-088 | [基于SpringBoot+Vue的在线编程与自动判题系统的设计与实现](catalog/archive-03.md#p-a-088) | [查看详情](catalog/archive-03.md#p-a-088) |
+| A-089 | [基于SpringBoot+Vue的在线考试](catalog/archive-03.md#p-a-089) | [查看详情](catalog/archive-03.md#p-a-089) |
+| A-090 | [基于SpringBoot+Vue的在线考试系统](catalog/archive-03.md#p-a-090) | [查看详情](catalog/archive-03.md#p-a-090) |
+| A-091 | [基于SpringBoot+Vue的在线课程学习平台设计与实现](catalog/archive-04.md#p-a-091) | [查看详情](catalog/archive-04.md#p-a-091) |
+| A-092 | [基于SpringBoot+Vue的在线陪诊预约系统的设计与实现](catalog/archive-04.md#p-a-092) | [查看详情](catalog/archive-04.md#p-a-092) |
+| A-093 | [基于SpringBoot+Vue的在线音乐网站设计与实现](catalog/archive-04.md#p-a-093) | [查看详情](catalog/archive-04.md#p-a-093) |
+| A-094 | [基于SpringBoot+Vue的基于spring boot高校学生课程选择管理系统](catalog/archive-04.md#p-a-094) | [查看详情](catalog/archive-04.md#p-a-094) |
+| A-095 | [基于SpringBoot+Vue的基于SpringBoot+vue.js养老管理系统](catalog/archive-04.md#p-a-095) | [查看详情](catalog/archive-04.md#p-a-095) |
+| A-096 | [基于SpringBoot+Vue的基于SpringBoot+Vue高考志愿填报系统](catalog/archive-04.md#p-a-096) | [查看详情](catalog/archive-04.md#p-a-096) |
+| A-097 | [基于SpringBoot+Vue的基于SpringBoot制造企业保密管理体系构建](catalog/archive-04.md#p-a-097) | [查看详情](catalog/archive-04.md#p-a-097) |
+| A-098 | [基于SpringBoot+Vue的基于springboot海博锐斯羽毛球俱乐部管理信息系统分析与设计](catalog/archive-04.md#p-a-098) | [查看详情](catalog/archive-04.md#p-a-098) |
+| A-099 | [基于SpringBoot+Vue的基于springboot电子宠物社区设计与实现](catalog/archive-04.md#p-a-099) | [查看详情](catalog/archive-04.md#p-a-099) |
+| A-100 | [基于SpringBoot+Vue的基于springboot菜谱点评系统](catalog/archive-04.md#p-a-100) | [查看详情](catalog/archive-04.md#p-a-100) |
+| A-101 | [基于SpringBoot+Vue的堤防工程文档管理系统](catalog/archive-04.md#p-a-101) | [查看详情](catalog/archive-04.md#p-a-101) |
+| A-102 | [基于SpringBoot+Vue的多囊卵巢综合征知识服务平台设计与实现](catalog/archive-04.md#p-a-102) | [查看详情](catalog/archive-04.md#p-a-102) |
+| A-103 | [基于SpringBoot+Vue的多角色协同图像标注平台设计与实现](catalog/archive-04.md#p-a-103) | [查看详情](catalog/archive-04.md#p-a-103) |
+| A-104 | [基于SpringBoot+Vue的大学生心理健康测评与分析系统的设计与实现](catalog/archive-04.md#p-a-104) | [查看详情](catalog/archive-04.md#p-a-104) |
+| A-105 | [基于SpringBoot+Vue的天天小吃美食网站设计与开发](catalog/archive-04.md#p-a-105) | [查看详情](catalog/archive-04.md#p-a-105) |
+| A-106 | [基于SpringBoot+Vue的天气大屏](catalog/archive-04.md#p-a-106) | [查看详情](catalog/archive-04.md#p-a-106) |
+| A-107 | [基于SpringBoot+Vue的学习系统的设计与实现](catalog/archive-04.md#p-a-107) | [查看详情](catalog/archive-04.md#p-a-107) |
+| A-108 | [基于SpringBoot+Vue的学生作业管理和抄袭检测系统](catalog/archive-04.md#p-a-108) | [查看详情](catalog/archive-04.md#p-a-108) |
+| A-109 | [基于SpringBoot+Vue的学生宿舍管理系统](catalog/archive-04.md#p-a-109) | [查看详情](catalog/archive-04.md#p-a-109) |
+| A-110 | [基于SpringBoot+Vue的学生宿舍管理系统的安全设计与实现](catalog/archive-04.md#p-a-110) | [查看详情](catalog/archive-04.md#p-a-110) |
+| A-111 | [基于SpringBoot+Vue的学生社团管理系统的设计与实现](catalog/archive-04.md#p-a-111) | [查看详情](catalog/archive-04.md#p-a-111) |
+| A-112 | [基于SpringBoot+Vue的学生选课系统设计与实现](catalog/archive-04.md#p-a-112) | [查看详情](catalog/archive-04.md#p-a-112) |
+| A-113 | [基于SpringBoot+Vue的宁大科院毕业生信息跟踪与服务平台的设计与实现](catalog/archive-04.md#p-a-113) | [查看详情](catalog/archive-04.md#p-a-113) |
+| A-114 | [基于SpringBoot+Vue的实时通信系统](catalog/archive-04.md#p-a-114) | [查看详情](catalog/archive-04.md#p-a-114) |
+| A-115 | [基于SpringBoot+Vue的实验室管理系统的设计与实现](catalog/archive-04.md#p-a-115) | [查看详情](catalog/archive-04.md#p-a-115) |
+| A-116 | [基于SpringBoot+Vue的宠物之家管理系统设计与实现](catalog/archive-04.md#p-a-116) | [查看详情](catalog/archive-04.md#p-a-116) |
+| A-117 | [基于SpringBoot+Vue的宠物寄养平台的设计与实现](catalog/archive-04.md#p-a-117) | [查看详情](catalog/archive-04.md#p-a-117) |
+| A-118 | [基于SpringBoot+Vue的宠物用品在线订购系统的设计与实现](catalog/archive-04.md#p-a-118) | [查看详情](catalog/archive-04.md#p-a-118) |
+| A-119 | [基于SpringBoot+Vue的宠物领养管理系统](catalog/archive-04.md#p-a-119) | [查看详情](catalog/archive-04.md#p-a-119) |
+| A-120 | [基于SpringBoot+Vue的宠物领养管理系统（二）](catalog/archive-04.md#p-a-120) | [查看详情](catalog/archive-04.md#p-a-120) |
+| A-121 | [基于SpringBoot+Vue的家具购买系统的设计与实现](catalog/archive-05.md#p-a-121) | [查看详情](catalog/archive-05.md#p-a-121) |
+| A-122 | [基于SpringBoot+Vue的小区物业报修系统的设计与实现](catalog/archive-05.md#p-a-122) | [查看详情](catalog/archive-05.md#p-a-122) |
+| A-123 | [基于SpringBoot+Vue的居民小区物业管理系统](catalog/archive-05.md#p-a-123) | [查看详情](catalog/archive-05.md#p-a-123) |
+| A-124 | [基于SpringBoot+Vue的工业数据跨平台共享接口设计与实现](catalog/archive-05.md#p-a-124) | [查看详情](catalog/archive-05.md#p-a-124) |
+| A-125 | [基于SpringBoot+Vue的希望小学校园运动健康系统设计](catalog/archive-05.md#p-a-125) | [查看详情](catalog/archive-05.md#p-a-125) |
+| A-126 | [基于SpringBoot+Vue的广科大社团活动管理系统设计与实现](catalog/archive-05.md#p-a-126) | [查看详情](catalog/archive-05.md#p-a-126) |
+| A-127 | [基于SpringBoot+Vue的开封水务预定与配送管理信息系统的设计与实现](catalog/archive-05.md#p-a-127) | [查看详情](catalog/archive-05.md#p-a-127) |
+| A-128 | [基于SpringBoot+Vue的心晴校园](catalog/archive-05.md#p-a-128) | [查看详情](catalog/archive-05.md#p-a-128) |
+| A-129 | [基于SpringBoot+Vue的心理咨询师考试报名网站](catalog/archive-05.md#p-a-129) | [查看详情](catalog/archive-05.md#p-a-129) |
+| A-130 | [基于SpringBoot+Vue的房屋租赁管理系统的设计与实现](catalog/archive-05.md#p-a-130) | [查看详情](catalog/archive-05.md#p-a-130) |
+| A-131 | [基于SpringBoot+Vue的手办交易全流程与社群互动一体化平台](catalog/archive-05.md#p-a-131) | [查看详情](catalog/archive-05.md#p-a-131) |
+| A-132 | [基于SpringBoot+Vue的手办盲盒销售系统的设计与实现](catalog/archive-05.md#p-a-132) | [查看详情](catalog/archive-05.md#p-a-132) |
+| A-133 | [基于SpringBoot+Vue的手机仓库管理系统的设计与实现](catalog/archive-05.md#p-a-133) | [查看详情](catalog/archive-05.md#p-a-133) |
+| A-134 | [基于SpringBoot+Vue的拾珠记珠串类产品电商平台的设计与实现](catalog/archive-05.md#p-a-134) | [查看详情](catalog/archive-05.md#p-a-134) |
+| A-135 | [基于SpringBoot+Vue的摄影创作社区平台](catalog/archive-05.md#p-a-135) | [查看详情](catalog/archive-05.md#p-a-135) |
+| A-136 | [基于SpringBoot+Vue的文献共享平台的设计与实现](catalog/archive-05.md#p-a-136) | [查看详情](catalog/archive-05.md#p-a-136) |
+| A-137 | [基于SpringBoot+Vue的新媒体共享摄影系统](catalog/archive-05.md#p-a-137) | [查看详情](catalog/archive-05.md#p-a-137) |
+| A-138 | [基于SpringBoot+Vue的旅游伙伴匹配系统](catalog/archive-05.md#p-a-138) | [查看详情](catalog/archive-05.md#p-a-138) |
+| A-139 | [基于SpringBoot+Vue的智慧农场农机管理信息系统](catalog/archive-05.md#p-a-139) | [查看详情](catalog/archive-05.md#p-a-139) |
+| A-140 | [基于SpringBoot+Vue的智慧办公OA系统设计与实现](catalog/archive-05.md#p-a-140) | [查看详情](catalog/archive-05.md#p-a-140) |
+| A-141 | [基于SpringBoot+Vue的智慧社区宠物管理平台的设计与实现](catalog/archive-05.md#p-a-141) | [查看详情](catalog/archive-05.md#p-a-141) |
+| A-142 | [基于SpringBoot+Vue的智能仓储管理系统设计与实现](catalog/archive-05.md#p-a-142) | [查看详情](catalog/archive-05.md#p-a-142) |
+| A-143 | [基于SpringBoot+Vue的智能医院门诊管理系统](catalog/archive-05.md#p-a-143) | [查看详情](catalog/archive-05.md#p-a-143) |
+| A-144 | [基于SpringBoot+Vue的智能宠物健康管理的系统设计与实现](catalog/archive-05.md#p-a-144) | [查看详情](catalog/archive-05.md#p-a-144) |
+| A-145 | [基于SpringBoot+Vue的智能排课系统](catalog/archive-05.md#p-a-145) | [查看详情](catalog/archive-05.md#p-a-145) |
+| A-146 | [基于SpringBoot+Vue的智能课堂互动系统的设计与实现](catalog/archive-05.md#p-a-146) | [查看详情](catalog/archive-05.md#p-a-146) |
+| A-147 | [基于SpringBoot+Vue的服装生产管理系统的设计与实现](catalog/archive-05.md#p-a-147) | [查看详情](catalog/archive-05.md#p-a-147) |
+| A-148 | [基于SpringBoot+Vue的机场航站楼设施巡检管理系统](catalog/archive-05.md#p-a-148) | [查看详情](catalog/archive-05.md#p-a-148) |
+| A-149 | [基于SpringBoot+Vue的校园二手书籍购物网站](catalog/archive-05.md#p-a-149) | [查看详情](catalog/archive-05.md#p-a-149) |
+| A-150 | [基于SpringBoot+Vue的校园二手图书交易平台设计与实现](catalog/archive-05.md#p-a-150) | [查看详情](catalog/archive-05.md#p-a-150) |
+| A-151 | [基于SpringBoot+Vue的校园兼职信息发布平台设计与实现](catalog/archive-06.md#p-a-151) | [查看详情](catalog/archive-06.md#p-a-151) |
+| A-152 | [基于SpringBoot+Vue的校园反诈宣传平台的设计与实现](catalog/archive-06.md#p-a-152) | [查看详情](catalog/archive-06.md#p-a-152) |
+| A-153 | [基于SpringBoot+Vue的校园外卖配送系统的设计与实现](catalog/archive-06.md#p-a-153) | [查看详情](catalog/archive-06.md#p-a-153) |
+| A-154 | [基于SpringBoot+Vue的校园安停车位预约管理系统的设计与实现](catalog/archive-06.md#p-a-154) | [查看详情](catalog/archive-06.md#p-a-154) |
+| A-155 | [基于SpringBoot+Vue的校园微课资源管理与在线学习系统的设计与实现](catalog/archive-06.md#p-a-155) | [查看详情](catalog/archive-06.md#p-a-155) |
+| A-156 | [基于SpringBoot+Vue的校园技能交换平台设计与实现](catalog/archive-06.md#p-a-156) | [查看详情](catalog/archive-06.md#p-a-156) |
+| A-157 | [基于SpringBoot+Vue的校园智能报修系统的设计与实现](catalog/archive-06.md#p-a-157) | [查看详情](catalog/archive-06.md#p-a-157) |
+| A-158 | [基于SpringBoot+Vue的校园社交匹配平台的设计与实现](catalog/archive-06.md#p-a-158) | [查看详情](catalog/archive-06.md#p-a-158) |
+| A-159 | [基于SpringBoot+Vue的校园综合学习服务平台设计与实现](catalog/archive-06.md#p-a-159) | [查看详情](catalog/archive-06.md#p-a-159) |
+| A-160 | [基于SpringBoot+Vue的校园绿色兑换平台](catalog/archive-06.md#p-a-160) | [查看详情](catalog/archive-06.md#p-a-160) |
+| A-161 | [基于SpringBoot+Vue的校园订餐系统](catalog/archive-06.md#p-a-161) | [查看详情](catalog/archive-06.md#p-a-161) |
+| A-162 | [基于SpringBoot+Vue的校园闲置交易系统的设计与实现](catalog/archive-06.md#p-a-162) | [查看详情](catalog/archive-06.md#p-a-162) |
+| A-163 | [基于SpringBoot+Vue的校园食堂点餐系统设计与实现](catalog/archive-06.md#p-a-163) | [查看详情](catalog/archive-06.md#p-a-163) |
+| A-164 | [基于SpringBoot+Vue的模型拼装教程网站的设计与实现](catalog/archive-06.md#p-a-164) | [查看详情](catalog/archive-06.md#p-a-164) |
+| A-165 | [基于SpringBoot+Vue的毕业生就业推荐信息管理系统的设计与实现](catalog/archive-06.md#p-a-165) | [查看详情](catalog/archive-06.md#p-a-165) |
+| A-166 | [基于SpringBoot+Vue的毕业生就业推荐信息管理系统（二）](catalog/archive-06.md#p-a-166) | [查看详情](catalog/archive-06.md#p-a-166) |
+| A-167 | [基于SpringBoot+Vue的水库水位监测与管理系统需求分析](catalog/archive-06.md#p-a-167) | [查看详情](catalog/archive-06.md#p-a-167) |
+| A-168 | [基于SpringBoot+Vue的水果蔬菜销售管理系统的设计与实现](catalog/archive-06.md#p-a-168) | [查看详情](catalog/archive-06.md#p-a-168) |
+| A-169 | [基于SpringBoot+Vue的汽车服务交易系统](catalog/archive-06.md#p-a-169) | [查看详情](catalog/archive-06.md#p-a-169) |
+| A-170 | [基于SpringBoot+Vue的河北省旅游](catalog/archive-06.md#p-a-170) | [查看详情](catalog/archive-06.md#p-a-170) |
+| A-171 | [基于SpringBoot+Vue的流浪动物救助驿站管理系统](catalog/archive-06.md#p-a-171) | [查看详情](catalog/archive-06.md#p-a-171) |
+| A-172 | [基于SpringBoot+Vue的游戏交易平台](catalog/archive-06.md#p-a-172) | [查看详情](catalog/archive-06.md#p-a-172) |
+| A-173 | [基于SpringBoot+Vue的潮流玩具盲盒选购网站的设计与实现](catalog/archive-06.md#p-a-173) | [查看详情](catalog/archive-06.md#p-a-173) |
+| A-174 | [基于SpringBoot+Vue的煤炭资源全生命周期管理系统设计与实现](catalog/archive-06.md#p-a-174) | [查看详情](catalog/archive-06.md#p-a-174) |
+| A-175 | [基于SpringBoot+Vue的特色农产品销售平台设计与实现](catalog/archive-06.md#p-a-175) | [查看详情](catalog/archive-06.md#p-a-175) |
+| A-176 | [基于SpringBoot+Vue的独立音乐人作品发布管理系统](catalog/archive-06.md#p-a-176) | [查看详情](catalog/archive-06.md#p-a-176) |
+| A-177 | [基于SpringBoot+Vue的玩具商城系统设计与开发](catalog/archive-06.md#p-a-177) | [查看详情](catalog/archive-06.md#p-a-177) |
+| A-178 | [基于SpringBoot+Vue的用户情感反馈的个性化音乐推荐系统的设计与实现](catalog/archive-06.md#p-a-178) | [查看详情](catalog/archive-06.md#p-a-178) |
+| A-179 | [基于SpringBoot+Vue的电竞主题酒店管理系统的设计与实现](catalog/archive-06.md#p-a-179) | [查看详情](catalog/archive-06.md#p-a-179) |
+| A-180 | [基于SpringBoot+Vue的矿区土地生态修复在线培训平台的研究与开发](catalog/archive-06.md#p-a-180) | [查看详情](catalog/archive-06.md#p-a-180) |
+| A-181 | [基于SpringBoot+Vue的社区人口管理系统设计与实现](catalog/archive-07.md#p-a-181) | [查看详情](catalog/archive-07.md#p-a-181) |
+| A-182 | [基于SpringBoot+Vue的社区待就业人员信息管理系统](catalog/archive-07.md#p-a-182) | [查看详情](catalog/archive-07.md#p-a-182) |
+| A-183 | [基于SpringBoot+Vue的窗帘定制化与管理](catalog/archive-07.md#p-a-183) | [查看详情](catalog/archive-07.md#p-a-183) |
+| A-184 | [基于SpringBoot+vue的网上二手书店管理系统的设计与实现](catalog/archive-07.md#p-a-184) | [查看详情](catalog/archive-07.md#p-a-184) |
+| A-185 | [基于SpringBoot+vue的网上二手书店管理系统的设计与开发](catalog/archive-07.md#p-a-185) | [查看详情](catalog/archive-07.md#p-a-185) |
+| A-186 | [基于SpringBoot+Vue的网上服装商城的设计与实现](catalog/archive-07.md#p-a-186) | [查看详情](catalog/archive-07.md#p-a-186) |
+| A-187 | [基于SpringBoot+Vue的网上订餐系统设计与实现](catalog/archive-07.md#p-a-187) | [查看详情](catalog/archive-07.md#p-a-187) |
+| A-188 | [基于SpringBoot+Vue的网络音乐平台的设计与实现](catalog/archive-07.md#p-a-188) | [查看详情](catalog/archive-07.md#p-a-188) |
+| A-189 | [基于SpringBoot+Vue的美食生成平台](catalog/archive-07.md#p-a-189) | [查看详情](catalog/archive-07.md#p-a-189) |
+| A-190 | [基于SpringBoot+Vue的考研资料分享与备考计划管理系统](catalog/archive-07.md#p-a-190) | [查看详情](catalog/archive-07.md#p-a-190) |
+| A-191 | [基于SpringBoot+Vue的育婴商场系统](catalog/archive-07.md#p-a-191) | [查看详情](catalog/archive-07.md#p-a-191) |
+| A-192 | [基于SpringBoot+Vue的药品订购系统的设计与实现](catalog/archive-07.md#p-a-192) | [查看详情](catalog/archive-07.md#p-a-192) |
+| A-193 | [基于SpringBoot+Vue的藏毯销售平台](catalog/archive-07.md#p-a-193) | [查看详情](catalog/archive-07.md#p-a-193) |
+| A-194 | [基于SpringBoot+Vue的警用装备台账管理系统设计与实现](catalog/archive-07.md#p-a-194) | [查看详情](catalog/archive-07.md#p-a-194) |
+| A-195 | [基于SpringBoot+Vue的计科学院学生竞赛信息系统的开发与设计](catalog/archive-07.md#p-a-195) | [查看详情](catalog/archive-07.md#p-a-195) |
+| A-196 | [基于SpringBoot+Vue的论坛网站](catalog/archive-07.md#p-a-196) | [查看详情](catalog/archive-07.md#p-a-196) |
+| A-197 | [基于SpringBoot+Vue的设施农业智慧生产大数据平台的设计与实现](catalog/archive-07.md#p-a-197) | [查看详情](catalog/archive-07.md#p-a-197) |
+| A-198 | [基于SpringBoot+Vue的贝壳房屋租赁系统](catalog/archive-07.md#p-a-198) | [查看详情](catalog/archive-07.md#p-a-198) |
+| A-199 | [基于SpringBoot+Vue的足球俱乐部管理系统的设计与实现](catalog/archive-07.md#p-a-199) | [查看详情](catalog/archive-07.md#p-a-199) |
+| A-200 | [基于SpringBoot+Vue的身体健康信息管理系统的设计与实现](catalog/archive-07.md#p-a-200) | [查看详情](catalog/archive-07.md#p-a-200) |
+| A-201 | [基于SpringBoot+Vue的车辆管理信息系统的设计与实现](catalog/archive-07.md#p-a-201) | [查看详情](catalog/archive-07.md#p-a-201) |
+| A-202 | [基于SpringBoot+Vue的轻量化班级作业提交与反馈系统设计与实现](catalog/archive-07.md#p-a-202) | [查看详情](catalog/archive-07.md#p-a-202) |
+| A-203 | [基于SpringBoot+Vue的郑州经贸学院作业管理系统](catalog/archive-07.md#p-a-203) | [查看详情](catalog/archive-07.md#p-a-203) |
+| A-204 | [基于SpringBoot+Vue的野草体育俱乐部管理平台的设计与实现](catalog/archive-07.md#p-a-204) | [查看详情](catalog/archive-07.md#p-a-204) |
+| A-205 | [基于SpringBoot+Vue的闲置交易系统的设计与实现](catalog/archive-07.md#p-a-205) | [查看详情](catalog/archive-07.md#p-a-205) |
+| A-206 | [基于SpringBoot+Vue的面向大学生情感倾诉的平台设计与实现](catalog/archive-07.md#p-a-206) | [查看详情](catalog/archive-07.md#p-a-206) |
+| A-207 | [基于SpringBoot+Vue的面向高校网络舆情监控与情感分析系统的设计与实现](catalog/archive-07.md#p-a-207) | [查看详情](catalog/archive-07.md#p-a-207) |
+| A-208 | [基于SpringBoot+Vue的风电场建设工程进度管理平台的设计与开发](catalog/archive-07.md#p-a-208) | [查看详情](catalog/archive-07.md#p-a-208) |
+| A-209 | [基于SpringBoot+vue的驾校管理系统](catalog/archive-07.md#p-a-209) | [查看详情](catalog/archive-07.md#p-a-209) |
+| A-210 | [基于SpringBoot+Vue的高中教学效果评价系统设计与实现](catalog/archive-07.md#p-a-210) | [查看详情](catalog/archive-07.md#p-a-210) |
+| A-211 | [基于SpringBoot+Vue的高校毕业论文管理系统](catalog/archive-08.md#p-a-211) | [查看详情](catalog/archive-08.md#p-a-211) |
+| A-212 | [基于SpringBoot+Vue的高校社团活动管理平台设计与实现](catalog/archive-08.md#p-a-212) | [查看详情](catalog/archive-08.md#p-a-212) |
+| A-213 | [基于SpringBoot+Vue的高校自习室预约管理系统的设计与实现](catalog/archive-08.md#p-a-213) | [查看详情](catalog/archive-08.md#p-a-213) |
+| A-214 | [基于SpringBoot+Vue的高考志愿推荐系统设计与实现](catalog/archive-08.md#p-a-214) | [查看详情](catalog/archive-08.md#p-a-214) |
+| A-215 | [基于SpringBoot+Vue的鲜管家生鲜冷链电商平台设计与实现](catalog/archive-08.md#p-a-215) | [查看详情](catalog/archive-08.md#p-a-215) |
+| A-216 | [基于SpringBoot+Vue的鲜花商城](catalog/archive-08.md#p-a-216) | [查看详情](catalog/archive-08.md#p-a-216) |
+| A-217 | [基于SpringBoot+微信小程序的中小学课后服务预约与管理系统功能设计文档](catalog/archive-08.md#p-a-217) | [查看详情](catalog/archive-08.md#p-a-217) |
+| A-218 | [基于SpringBoot+微信小程序的健身体育用品管理系统](catalog/archive-08.md#p-a-218) | [查看详情](catalog/archive-08.md#p-a-218) |
+| A-219 | [基于SpringBoot+微信小程序的健身房管理系统](catalog/archive-08.md#p-a-219) | [查看详情](catalog/archive-08.md#p-a-219) |
+| A-220 | [基于SpringBoot+微信小程序的动物救助系统的设计与实现](catalog/archive-08.md#p-a-220) | [查看详情](catalog/archive-08.md#p-a-220) |
+| A-221 | [基于SpringBoot+微信小程序的外卖点餐系统](catalog/archive-08.md#p-a-221) | [查看详情](catalog/archive-08.md#p-a-221) |
+| A-222 | [基于SpringBoot+微信小程序的家校社管理系统](catalog/archive-08.md#p-a-222) | [查看详情](catalog/archive-08.md#p-a-222) |
+| A-223 | [基于SpringBoot+微信小程序的帮一帮志愿者系统的设计与实现](catalog/archive-08.md#p-a-223) | [查看详情](catalog/archive-08.md#p-a-223) |
+| A-224 | [基于SpringBoot+微信小程序的干洗店线上服务平台的设计与开发](catalog/archive-08.md#p-a-224) | [查看详情](catalog/archive-08.md#p-a-224) |
+| A-225 | [基于SpringBoot+微信小程序的心情驿站](catalog/archive-08.md#p-a-225) | [查看详情](catalog/archive-08.md#p-a-225) |
+| A-226 | [基于SpringBoot+微信小程序的无人零售店管理系统的设计与实现](catalog/archive-08.md#p-a-226) | [查看详情](catalog/archive-08.md#p-a-226) |
+| A-227 | [基于SpringBoot+微信小程序的晨间餐饮管理系统的设计与实现](catalog/archive-08.md#p-a-227) | [查看详情](catalog/archive-08.md#p-a-227) |
+| A-228 | [基于SpringBoot+微信小程序的服饰商城系统的设计与实现](catalog/archive-08.md#p-a-228) | [查看详情](catalog/archive-08.md#p-a-228) |
+| A-229 | [基于SpringBoot+微信小程序的本地小众美食探店分享系统的设计与实现](catalog/archive-08.md#p-a-229) | [查看详情](catalog/archive-08.md#p-a-229) |
+| A-230 | [基于SpringBoot+微信小程序的校园二手书籍交易平台设计与实现](catalog/archive-08.md#p-a-230) | [查看详情](catalog/archive-08.md#p-a-230) |
+| A-231 | [基于SpringBoot+微信小程序的校园二手图书漂流兑换平台](catalog/archive-08.md#p-a-231) | [查看详情](catalog/archive-08.md#p-a-231) |
+| A-232 | [基于SpringBoot+微信小程序的校园外卖柜管理系统设计与实现](catalog/archive-08.md#p-a-232) | [查看详情](catalog/archive-08.md#p-a-232) |
+| A-233 | [基于SpringBoot+微信小程序的校园快递代取](catalog/archive-08.md#p-a-233) | [查看详情](catalog/archive-08.md#p-a-233) |
+| A-234 | [基于SpringBoot+微信小程序的校园自习室预约系统设计与实现](catalog/archive-08.md#p-a-234) | [查看详情](catalog/archive-08.md#p-a-234) |
+| A-235 | [基于SpringBoot+微信小程序的校园跑腿任务智能匹配系统设计与实现](catalog/archive-08.md#p-a-235) | [查看详情](catalog/archive-08.md#p-a-235) |
+| A-236 | [基于SpringBoot+微信小程序的校园跑腿服务平台的设计与实现](catalog/archive-08.md#p-a-236) | [查看详情](catalog/archive-08.md#p-a-236) |
+| A-237 | [基于SpringBoot+微信小程序的点餐小程序的设计与实现](catalog/archive-08.md#p-a-237) | [查看详情](catalog/archive-08.md#p-a-237) |
+| A-238 | [基于SpringBoot+微信小程序的社区团购拼单系统设计与实现](catalog/archive-08.md#p-a-238) | [查看详情](catalog/archive-08.md#p-a-238) |
+| A-239 | [基于SpringBoot+微信小程序的社区团购系统设计与实现](catalog/archive-08.md#p-a-239) | [查看详情](catalog/archive-08.md#p-a-239) |
+| A-240 | [基于SpringBoot+微信小程序的社区家政服务平台的设计与实现](catalog/archive-08.md#p-a-240) | [查看详情](catalog/archive-08.md#p-a-240) |
+| A-241 | [基于SpringBoot+微信小程序的社区慢性病管理系统](catalog/archive-09.md#p-a-241) | [查看详情](catalog/archive-09.md#p-a-241) |
+| A-242 | [基于SpringBoot+微信小程序的租房管理系统设计与实现](catalog/archive-09.md#p-a-242) | [查看详情](catalog/archive-09.md#p-a-242) |
+| A-243 | [基于SpringBoot+微信小程序的粮仓综合检测系统设计](catalog/archive-09.md#p-a-243) | [查看详情](catalog/archive-09.md#p-a-243) |
+| A-244 | [基于SpringBoot+微信小程序的综合演出票务服务平台](catalog/archive-09.md#p-a-244) | [查看详情](catalog/archive-09.md#p-a-244) |
+| A-245 | [基于SpringBoot+微信小程序的舞龙舞狮服务平台](catalog/archive-09.md#p-a-245) | [查看详情](catalog/archive-09.md#p-a-245) |
+| A-246 | [基于SpringBoot+微信小程序的融合碳积分与绿色消费导向的校园订餐系统设计与实现](catalog/archive-09.md#p-a-246) | [查看详情](catalog/archive-09.md#p-a-246) |
+| A-247 | [基于SpringBoot+微信小程序的警务培训管理平台设计与实现](catalog/archive-09.md#p-a-247) | [查看详情](catalog/archive-09.md#p-a-247) |
+| A-248 | [基于SpringBoot+微信小程序的语言学习闯关小程序的设计与实现](catalog/archive-09.md#p-a-248) | [查看详情](catalog/archive-09.md#p-a-248) |
+| A-249 | [基于SpringBoot+微信小程序的饮食健康与管理系统的设计与实现](catalog/archive-09.md#p-a-249) | [查看详情](catalog/archive-09.md#p-a-249) |
+| A-250 | [基于SpringBoot的学生成绩管理系统的设计与实现](catalog/archive-09.md#p-a-250) | [查看详情](catalog/archive-09.md#p-a-250) |
+| A-251 | [基于SpringBoot的西夏王陵景点信息管理系统](catalog/archive-09.md#p-a-251) | [查看详情](catalog/archive-09.md#p-a-251) |
+| A-252 | [基于SSM的企业办公用品申领管理系统设计与实现](catalog/archive-09.md#p-a-252) | [查看详情](catalog/archive-09.md#p-a-252) |
+| A-253 | [基于Vue的企业合同质量检测智能审核系统](catalog/archive-09.md#p-a-253) | [查看详情](catalog/archive-09.md#p-a-253) |
+| A-254 | [基于微信小程序的二手交易平台的设计与实现](catalog/archive-09.md#p-a-254) | [查看详情](catalog/archive-09.md#p-a-254) |
+| A-255 | [基于微信小程序的单词记忆智能辅助小程序](catalog/archive-09.md#p-a-255) | [查看详情](catalog/archive-09.md#p-a-255) |
+| A-256 | [基于微信小程序的周边收藏社交平台](catalog/archive-09.md#p-a-256) | [查看详情](catalog/archive-09.md#p-a-256) |
