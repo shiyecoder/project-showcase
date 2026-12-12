@@ -220,8 +220,8 @@
 | A-076 | [基于SpringBoot+Vue的医院后勤保障服务系统设计与开发](https://github.com/shiyecoder/a-076-springboot-hospital-logistics-support-service) | [查看详情](https://github.com/shiyecoder/a-076-springboot-hospital-logistics-support-service) |
 | A-077 | [基于SpringBoot+Vue的博物馆文物管理系统设计与实现](https://github.com/shiyecoder/a-077-springboot-museum-cultural-relic) | [查看详情](https://github.com/shiyecoder/a-077-springboot-museum-cultural-relic) |
 | A-078 | [基于SpringBoot+Vue的博物馆线上数字化展示](https://github.com/shiyecoder/a-078-springboot-museum-display) | [查看详情](https://github.com/shiyecoder/a-078-springboot-museum-display) |
-| A-079 | [基于SpringBoot+Vue的周边交易系统的设计与实现](catalog/archive-03.md#p-a-079) | [查看详情](catalog/archive-03.md#p-a-079) |
-| A-080 | [基于SpringBoot+Vue的咖啡店管理系统的设计与实现](catalog/archive-03.md#p-a-080) | [查看详情](catalog/archive-03.md#p-a-080) |
+| A-079 | [基于SpringBoot+Vue的周边交易系统的设计与实现](https://github.com/shiyecoder/a-079-springboot-merchandise) | [查看详情](https://github.com/shiyecoder/a-079-springboot-merchandise) |
+| A-080 | [基于SpringBoot+Vue的咖啡店管理系统的设计与实现](https://github.com/shiyecoder/a-080-springboot-coffee) | [查看详情](https://github.com/shiyecoder/a-080-springboot-coffee) |
 | A-081 | [基于SpringBoot+Vue的咖啡馆管理系统](catalog/archive-03.md#p-a-081) | [查看详情](catalog/archive-03.md#p-a-081) |
 | A-082 | [基于SpringBoot+Vue的商超进销存信息管理系统设计](catalog/archive-03.md#p-a-082) | [查看详情](catalog/archive-03.md#p-a-082) |
 | A-083 | [基于SpringBoot+Vue的喀什好物——喀什特产数字化展示与推广网站设计与实现](catalog/archive-03.md#p-a-083) | [查看详情](catalog/archive-03.md#p-a-083) |
