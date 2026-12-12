@@ -128,8 +128,8 @@
 | NEW-043 | [基于SpringBoot+Vue的博物馆数字藏品与线上展厅系统](https://github.com/shiyecoder/new-043-springboot-museum) | [查看详情](https://github.com/shiyecoder/new-043-springboot-museum) |
 | NEW-044 | [基于SpringBoot+Vue的景区智慧导览与语音讲解系统](https://github.com/shiyecoder/new-044-springboot-scenic-area-guide) | [查看详情](https://github.com/shiyecoder/new-044-springboot-scenic-area-guide) |
 | NEW-045 | [基于SpringBoot+Vue的民宿房态与周边玩乐推荐系统](https://github.com/shiyecoder/new-045-springboot-homestay-room-status-merchandise-recommendation) | [查看详情](https://github.com/shiyecoder/new-045-springboot-homestay-room-status-merchandise-recommendation) |
-| NEW-046 | [基于SpringBoot+Vue的演出票务实名核销与入场检票系统](catalog/new-02.md#p-new-046) | [查看详情](catalog/new-02.md#p-new-046) |
-| NEW-047 | [基于SpringBoot+Vue的茶文化旅游体验与茶园认养系统](catalog/new-02.md#p-new-047) | [查看详情](catalog/new-02.md#p-new-047) |
+| NEW-046 | [基于SpringBoot+Vue的演出票务实名核销与入场检票系统](https://github.com/shiyecoder/new-046-springboot-performance) | [查看详情](https://github.com/shiyecoder/new-046-springboot-performance) |
+| NEW-047 | [基于SpringBoot+Vue的茶文化旅游体验与茶园认养系统](https://github.com/shiyecoder/new-047-springboot-culture-tourism-experience) | [查看详情](https://github.com/shiyecoder/new-047-springboot-culture-tourism-experience) |
 | NEW-048 | [基于SpringBoot+Vue的乡村民宿联盟分销与结算系统](catalog/new-02.md#p-new-048) | [查看详情](catalog/new-02.md#p-new-048) |
 | NEW-049 | [基于SpringBoot+Vue的城市漫步路线共创与打卡系统](catalog/new-02.md#p-new-049) | [查看详情](catalog/new-02.md#p-new-049) |
 | NEW-050 | [基于SpringBoot+Vue的旅拍素材版权登记与授权系统](catalog/new-02.md#p-new-050) | [查看详情](catalog/new-02.md#p-new-050) |
