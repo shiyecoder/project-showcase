@@ -158,8 +158,8 @@
 | A-014 | [基于Flask+Vue的大学生心理健康助手系统设计与实现](https://github.com/shiyecoder/a-014-flask-student-psychology-health-assistant) | [查看详情](https://github.com/shiyecoder/a-014-flask-student-psychology-health-assistant) |
 | A-015 | [基于Flask+Vue的学生成绩分析系统设计与实现](https://github.com/shiyecoder/a-015-flask-student-score-analysis) | [查看详情](https://github.com/shiyecoder/a-015-flask-student-score-analysis) |
 | A-016 | [基于Flask+Vue的校园二手物品交易平台的设计与实现](https://github.com/shiyecoder/a-016-flask-campus-secondhand-item) | [查看详情](https://github.com/shiyecoder/a-016-flask-campus-secondhand-item) |
-| A-017 | [基于Flask+Vue的校园闲置资源回收系统](catalog/archive-01.md#p-a-017) | [查看详情](catalog/archive-01.md#p-a-017) |
-| A-018 | [基于Flask+Vue的电影推荐](catalog/archive-01.md#p-a-018) | [查看详情](catalog/archive-01.md#p-a-018) |
+| A-017 | [基于Flask+Vue的校园闲置资源回收系统](https://github.com/shiyecoder/a-017-flask-campus-idle-recycling) | [查看详情](https://github.com/shiyecoder/a-017-flask-campus-idle-recycling) |
+| A-018 | [基于Flask+Vue的电影推荐](https://github.com/shiyecoder/a-018-flask-movie-recommendation) | [查看详情](https://github.com/shiyecoder/a-018-flask-movie-recommendation) |
 | A-019 | [基于Flask+Vue的电影推荐系统的设计与实现](catalog/archive-01.md#p-a-019) | [查看详情](catalog/archive-01.md#p-a-019) |
 | A-020 | [基于Flask+Vue的癌症数据分析与可视化系统](catalog/archive-01.md#p-a-020) | [查看详情](catalog/archive-01.md#p-a-020) |
 | A-021 | [基于Flask+Vue的短视频联合推荐与评分预测](catalog/archive-01.md#p-a-021) | [查看详情](catalog/archive-01.md#p-a-021) |
