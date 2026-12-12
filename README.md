@@ -178,14 +178,14 @@
 | A-034 | [基于JavaWeb+Vue的宠物领养管理系统的设计与实现](https://github.com/shiyecoder/a-034-javaweb-pet-adoption) | [查看详情](https://github.com/shiyecoder/a-034-javaweb-pet-adoption) |
 | A-035 | [基于JavaWeb的多角色协同的汽车文化交易平台的设计与实现](https://github.com/shiyecoder/a-035-javaweb-collaboration-automobile-culture) | [查看详情](https://github.com/shiyecoder/a-035-javaweb-collaboration-automobile-culture) |
 | A-036 | [基于JavaWeb的学生公寓管理系统的设计与实现](https://github.com/shiyecoder/a-036-javaweb-student-apartment) | [查看详情](https://github.com/shiyecoder/a-036-javaweb-student-apartment) |
-| A-037 | [基于JavaWeb的教育督导管理系统的设计与实现](catalog/archive-02.md#p-a-037) | [查看详情](catalog/archive-02.md#p-a-037) |
-| A-038 | [基于JavaWeb的电车充电桩管理系统的设计与实现](catalog/archive-02.md#p-a-038) | [查看详情](catalog/archive-02.md#p-a-038) |
-| A-039 | [基于JavaWeb的社区高血压慢性病健康管理系统设计与实现](catalog/archive-02.md#p-a-039) | [查看详情](catalog/archive-02.md#p-a-039) |
-| A-040 | [基于JavaWeb的高校实验室管理系统的设计与实现](catalog/archive-02.md#p-a-040) | [查看详情](catalog/archive-02.md#p-a-040) |
-| A-041 | [基于PHP的企业人事信息管理系统](catalog/archive-02.md#p-a-041) | [查看详情](catalog/archive-02.md#p-a-041) |
-| A-042 | [基于PHP的博物馆管理系统](catalog/archive-02.md#p-a-042) | [查看详情](catalog/archive-02.md#p-a-042) |
-| A-043 | [基于Python+PHP+Vue的垃圾分类查询与知识普及平台的设计与实现](catalog/archive-02.md#p-a-043) | [查看详情](catalog/archive-02.md#p-a-043) |
-| A-044 | [基于Python+PHP+微信小程序的农产品在线销售与微信小程序管理系统](catalog/archive-02.md#p-a-044) | [查看详情](catalog/archive-02.md#p-a-044) |
+| A-037 | [基于JavaWeb的教育督导管理系统的设计与实现](https://github.com/shiyecoder/a-037-javaweb-supervision) | [查看详情](https://github.com/shiyecoder/a-037-javaweb-supervision) |
+| A-038 | [基于JavaWeb的电车充电桩管理系统的设计与实现](https://github.com/shiyecoder/a-038-javaweb-charging-pile) | [查看详情](https://github.com/shiyecoder/a-038-javaweb-charging-pile) |
+| A-039 | [基于JavaWeb的社区高血压慢性病健康管理系统设计与实现](https://github.com/shiyecoder/a-039-javaweb-community-chronic-disease-health) | [查看详情](https://github.com/shiyecoder/a-039-javaweb-community-chronic-disease-health) |
+| A-040 | [基于JavaWeb的高校实验室管理系统的设计与实现](https://github.com/shiyecoder/a-040-javaweb-college-laboratory) | [查看详情](https://github.com/shiyecoder/a-040-javaweb-college-laboratory) |
+| A-041 | [基于PHP的企业人事信息管理系统](https://github.com/shiyecoder/a-041-php-enterprise-hr) | [查看详情](https://github.com/shiyecoder/a-041-php-enterprise-hr) |
+| A-042 | [基于PHP的博物馆管理系统](https://github.com/shiyecoder/a-042-php-museum) | [查看详情](https://github.com/shiyecoder/a-042-php-museum) |
+| A-043 | [基于Python+PHP+Vue的垃圾分类查询与知识普及平台的设计与实现](https://github.com/shiyecoder/a-043-php-waste-query-knowledge) | [查看详情](https://github.com/shiyecoder/a-043-php-waste-query-knowledge) |
+| A-044 | [基于Python+PHP+微信小程序的农产品在线销售与微信小程序管理系统](https://github.com/shiyecoder/a-044-miniprogram-wechat-agricultural-sales) | [查看详情](https://github.com/shiyecoder/a-044-miniprogram-wechat-agricultural-sales) |
 | A-045 | [基于Python+微信小程序的慢性病患者健康管理系统的设计与实现](catalog/archive-02.md#p-a-045) | [查看详情](catalog/archive-02.md#p-a-045) |
 | A-046 | [基于Python的商品房优选系统分析研究](catalog/archive-02.md#p-a-046) | [查看详情](catalog/archive-02.md#p-a-046) |
 | A-047 | [基于Spring Boot传媒公司员工管理系统的设计与实现](catalog/archive-02.md#p-a-047) | [查看详情](catalog/archive-02.md#p-a-047) |
