@@ -160,14 +160,14 @@
 | A-016 | [基于Flask+Vue的校园二手物品交易平台的设计与实现](https://github.com/shiyecoder/a-016-flask-campus-secondhand-item) | [查看详情](https://github.com/shiyecoder/a-016-flask-campus-secondhand-item) |
 | A-017 | [基于Flask+Vue的校园闲置资源回收系统](https://github.com/shiyecoder/a-017-flask-campus-idle-recycling) | [查看详情](https://github.com/shiyecoder/a-017-flask-campus-idle-recycling) |
 | A-018 | [基于Flask+Vue的电影推荐](https://github.com/shiyecoder/a-018-flask-movie-recommendation) | [查看详情](https://github.com/shiyecoder/a-018-flask-movie-recommendation) |
-| A-019 | [基于Flask+Vue的电影推荐系统的设计与实现](catalog/archive-01.md#p-a-019) | [查看详情](catalog/archive-01.md#p-a-019) |
-| A-020 | [基于Flask+Vue的癌症数据分析与可视化系统](catalog/archive-01.md#p-a-020) | [查看详情](catalog/archive-01.md#p-a-020) |
-| A-021 | [基于Flask+Vue的短视频联合推荐与评分预测](catalog/archive-01.md#p-a-021) | [查看详情](catalog/archive-01.md#p-a-021) |
-| A-022 | [基于Flask+Vue的社区养老服务数据分析系统的设计与实现](catalog/archive-01.md#p-a-022) | [查看详情](catalog/archive-01.md#p-a-022) |
-| A-023 | [基于Flask+Vue的车企客户流失预测系统的设计与实现](catalog/archive-01.md#p-a-023) | [查看详情](catalog/archive-01.md#p-a-023) |
-| A-024 | [基于Flask+Vue的面向AI Agent探测式负载的区块链](catalog/archive-01.md#p-a-024) | [查看详情](catalog/archive-01.md#p-a-024) |
-| A-025 | [基于Flask+微信小程序的校园二手物品交易Web小程序设计与实现](catalog/archive-01.md#p-a-025) | [查看详情](catalog/archive-01.md#p-a-025) |
-| A-026 | [基于Flask+微信小程序的社区生活便民互助平台设计与实现](catalog/archive-01.md#p-a-026) | [查看详情](catalog/archive-01.md#p-a-026) |
+| A-019 | [基于Flask+Vue的电影推荐系统的设计与实现](https://github.com/shiyecoder/a-019-flask-movie-recommendation) | [查看详情](https://github.com/shiyecoder/a-019-flask-movie-recommendation) |
+| A-020 | [基于Flask+Vue的癌症数据分析与可视化系统](https://github.com/shiyecoder/a-020-flask-data-analysis) | [查看详情](https://github.com/shiyecoder/a-020-flask-data-analysis) |
+| A-021 | [基于Flask+Vue的短视频联合推荐与评分预测](https://github.com/shiyecoder/a-021-flask-short-video-recommendation-rating-prediction) | [查看详情](https://github.com/shiyecoder/a-021-flask-short-video-recommendation-rating-prediction) |
+| A-022 | [基于Flask+Vue的社区养老服务数据分析系统的设计与实现](https://github.com/shiyecoder/a-022-flask-community-elderly-service-data-analysis) | [查看详情](https://github.com/shiyecoder/a-022-flask-community-elderly-service-data-analysis) |
+| A-023 | [基于Flask+Vue的车企客户流失预测系统的设计与实现](https://github.com/shiyecoder/a-023-flask-customer-churn-prediction) | [查看详情](https://github.com/shiyecoder/a-023-flask-customer-churn-prediction) |
+| A-024 | [基于Flask+Vue的面向AI Agent探测式负载的区块链](https://github.com/shiyecoder/a-024-flask-detection) | [查看详情](https://github.com/shiyecoder/a-024-flask-detection) |
+| A-025 | [基于Flask+微信小程序的校园二手物品交易Web小程序设计与实现](https://github.com/shiyecoder/a-025-miniprogram-wechat-campus-secondhand-item-trading) | [查看详情](https://github.com/shiyecoder/a-025-miniprogram-wechat-campus-secondhand-item-trading) |
+| A-026 | [基于Flask+微信小程序的社区生活便民互助平台设计与实现](https://github.com/shiyecoder/a-026-miniprogram-wechat-community-life-convenience-mutual) | [查看详情](https://github.com/shiyecoder/a-026-miniprogram-wechat-community-life-convenience-mutual) |
 | A-027 | [基于Flask的京东电商手机销售数据分析系统设计与实现](catalog/archive-01.md#p-a-027) | [查看详情](catalog/archive-01.md#p-a-027) |
 | A-028 | [基于Flask的博客网站设计与实现](catalog/archive-01.md#p-a-028) | [查看详情](catalog/archive-01.md#p-a-028) |
 | A-029 | [基于Flask的高唐县医院药房取药管理平台的设计与实现](catalog/archive-01.md#p-a-029) | [查看详情](catalog/archive-01.md#p-a-029) |
