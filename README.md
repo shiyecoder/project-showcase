@@ -168,8 +168,8 @@
 | A-024 | [基于Flask+Vue的面向AI Agent探测式负载的区块链](https://github.com/shiyecoder/a-024-flask-detection) | [查看详情](https://github.com/shiyecoder/a-024-flask-detection) |
 | A-025 | [基于Flask+微信小程序的校园二手物品交易Web小程序设计与实现](https://github.com/shiyecoder/a-025-miniprogram-wechat-campus-secondhand-item-trading) | [查看详情](https://github.com/shiyecoder/a-025-miniprogram-wechat-campus-secondhand-item-trading) |
 | A-026 | [基于Flask+微信小程序的社区生活便民互助平台设计与实现](https://github.com/shiyecoder/a-026-miniprogram-wechat-community-life-convenience-mutual) | [查看详情](https://github.com/shiyecoder/a-026-miniprogram-wechat-community-life-convenience-mutual) |
-| A-027 | [基于Flask的京东电商手机销售数据分析系统设计与实现](catalog/archive-01.md#p-a-027) | [查看详情](catalog/archive-01.md#p-a-027) |
-| A-028 | [基于Flask的博客网站设计与实现](catalog/archive-01.md#p-a-028) | [查看详情](catalog/archive-01.md#p-a-028) |
+| A-027 | [基于Flask的京东电商手机销售数据分析系统设计与实现](https://github.com/shiyecoder/a-027-flask-ecommerce-mobile-sales-data-analysis) | [查看详情](https://github.com/shiyecoder/a-027-flask-ecommerce-mobile-sales-data-analysis) |
+| A-028 | [基于Flask的博客网站设计与实现](https://github.com/shiyecoder/a-028-flask-blog) | [查看详情](https://github.com/shiyecoder/a-028-flask-blog) |
 | A-029 | [基于Flask的高唐县医院药房取药管理平台的设计与实现](catalog/archive-01.md#p-a-029) | [查看详情](catalog/archive-01.md#p-a-029) |
 | A-030 | [基于html5的旅游信息管理系统的设计与实现](catalog/archive-01.md#p-a-030) | [查看详情](catalog/archive-01.md#p-a-030) |
 | A-031 | [基于HTML5的森林环保](catalog/archive-02.md#p-a-031) | [查看详情](catalog/archive-02.md#p-a-031) |
