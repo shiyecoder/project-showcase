@@ -148,8 +148,8 @@
 | A-004 | [基于Django+Vue的天气查询与预警提示系统设计](https://github.com/shiyecoder/a-004-django-weather-query-warning) | [查看详情](https://github.com/shiyecoder/a-004-django-weather-query-warning) |
 | A-005 | [基于Django+Vue的毕业生就业数据分析管理可视化系统的设计与实现](https://github.com/shiyecoder/a-005-django-graduate-employment-data-analysis) | [查看详情](https://github.com/shiyecoder/a-005-django-graduate-employment-data-analysis) |
 | A-006 | [基于Django+Vue的篮球赛事管理](https://github.com/shiyecoder/a-006-django-basketball) | [查看详情](https://github.com/shiyecoder/a-006-django-basketball) |
-| A-007 | [基于Django+Vue的能源管理与需求响应系统设计与实现](catalog/archive-01.md#p-a-007) | [查看详情](catalog/archive-01.md#p-a-007) |
-| A-008 | [基于FastAPI+Vue的Webshell检测平台的设计与实现](catalog/archive-01.md#p-a-008) | [查看详情](catalog/archive-01.md#p-a-008) |
+| A-007 | [基于Django+Vue的能源管理与需求响应系统设计与实现](https://github.com/shiyecoder/a-007-django-energy-demand-response) | [查看详情](https://github.com/shiyecoder/a-007-django-energy-demand-response) |
+| A-008 | [基于FastAPI+Vue的Webshell检测平台的设计与实现](https://github.com/shiyecoder/a-008-fastapi-detection) | [查看详情](https://github.com/shiyecoder/a-008-fastapi-detection) |
 | A-009 | [基于fastapi+vue的在线音乐网站](catalog/archive-01.md#p-a-009) | [查看详情](catalog/archive-01.md#p-a-009) |
 | A-010 | [基于FastAPI+Vue的本地文档智能问答系统的设计与实现](catalog/archive-01.md#p-a-010) | [查看详情](catalog/archive-01.md#p-a-010) |
 | A-011 | [基于FastAPI+Vue的毕业论文选题智能推荐系统的设计与实现](catalog/archive-01.md#p-a-011) | [查看详情](catalog/archive-01.md#p-a-011) |
