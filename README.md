@@ -186,14 +186,14 @@
 | A-042 | [基于PHP的博物馆管理系统](https://github.com/shiyecoder/a-042-php-museum) | [查看详情](https://github.com/shiyecoder/a-042-php-museum) |
 | A-043 | [基于Python+PHP+Vue的垃圾分类查询与知识普及平台的设计与实现](https://github.com/shiyecoder/a-043-php-waste-query-knowledge) | [查看详情](https://github.com/shiyecoder/a-043-php-waste-query-knowledge) |
 | A-044 | [基于Python+PHP+微信小程序的农产品在线销售与微信小程序管理系统](https://github.com/shiyecoder/a-044-miniprogram-wechat-agricultural-sales) | [查看详情](https://github.com/shiyecoder/a-044-miniprogram-wechat-agricultural-sales) |
-| A-045 | [基于Python+微信小程序的慢性病患者健康管理系统的设计与实现](catalog/archive-02.md#p-a-045) | [查看详情](catalog/archive-02.md#p-a-045) |
-| A-046 | [基于Python的商品房优选系统分析研究](catalog/archive-02.md#p-a-046) | [查看详情](catalog/archive-02.md#p-a-046) |
-| A-047 | [基于Spring Boot传媒公司员工管理系统的设计与实现](catalog/archive-02.md#p-a-047) | [查看详情](catalog/archive-02.md#p-a-047) |
-| A-048 | [基于SpringBoot+uni-app+微信小程序的蛋糕店微信小程序的设计与开发](catalog/archive-02.md#p-a-048) | [查看详情](catalog/archive-02.md#p-a-048) |
-| A-049 | [基于SpringBoot+uni-app的赛事助手](catalog/archive-02.md#p-a-049) | [查看详情](catalog/archive-02.md#p-a-049) |
-| A-050 | [基于SpringBoot+Vue家具定制平台的设计与实现](catalog/archive-02.md#p-a-050) | [查看详情](catalog/archive-02.md#p-a-050) |
-| A-051 | [基于SpringBoot+Vue的BS架构的校园智慧报修系统](catalog/archive-02.md#p-a-051) | [查看详情](catalog/archive-02.md#p-a-051) |
-| A-052 | [基于SpringBoot+vue的web端大学生健康打卡与运动管理系统](catalog/archive-02.md#p-a-052) | [查看详情](catalog/archive-02.md#p-a-052) |
+| A-045 | [基于Python+微信小程序的慢性病患者健康管理系统的设计与实现](https://github.com/shiyecoder/a-045-miniprogram-wechat-chronic-disease-health) | [查看详情](https://github.com/shiyecoder/a-045-miniprogram-wechat-chronic-disease-health) |
+| A-046 | [基于Python的商品房优选系统分析研究](https://github.com/shiyecoder/a-046-python-commercial-housing) | [查看详情](https://github.com/shiyecoder/a-046-python-commercial-housing) |
+| A-047 | [基于Spring Boot传媒公司员工管理系统的设计与实现](https://github.com/shiyecoder/a-047-springboot-media-company-employee) | [查看详情](https://github.com/shiyecoder/a-047-springboot-media-company-employee) |
+| A-048 | [基于SpringBoot+uni-app+微信小程序的蛋糕店微信小程序的设计与开发](https://github.com/shiyecoder/a-048-miniprogram-wechat-cake) | [查看详情](https://github.com/shiyecoder/a-048-miniprogram-wechat-cake) |
+| A-049 | [基于SpringBoot+uni-app的赛事助手](https://github.com/shiyecoder/a-049-miniprogram-event-assistant) | [查看详情](https://github.com/shiyecoder/a-049-miniprogram-event-assistant) |
+| A-050 | [基于SpringBoot+Vue家具定制平台的设计与实现](https://github.com/shiyecoder/a-050-springboot-furniture-customization) | [查看详情](https://github.com/shiyecoder/a-050-springboot-furniture-customization) |
+| A-051 | [基于SpringBoot+Vue的BS架构的校园智慧报修系统](https://github.com/shiyecoder/a-051-springboot-architecture-campus-repair) | [查看详情](https://github.com/shiyecoder/a-051-springboot-architecture-campus-repair) |
+| A-052 | [基于SpringBoot+vue的web端大学生健康打卡与运动管理系统](https://github.com/shiyecoder/a-052-springboot-student-health-checkin) | [查看详情](https://github.com/shiyecoder/a-052-springboot-student-health-checkin) |
 | A-053 | [基于SpringBoot+Vue的个人健康信息管理系统的设计与实现](catalog/archive-02.md#p-a-053) | [查看详情](catalog/archive-02.md#p-a-053) |
 | A-054 | [基于SpringBoot+Vue的个性化旅游路线推荐系统的设计与实现](catalog/archive-02.md#p-a-054) | [查看详情](catalog/archive-02.md#p-a-054) |
 | A-055 | [基于SpringBoot+Vue的个性化自习室座位预约系统](catalog/archive-02.md#p-a-055) | [查看详情](catalog/archive-02.md#p-a-055) |
