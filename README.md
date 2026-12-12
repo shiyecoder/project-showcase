@@ -102,8 +102,8 @@
 | NEW-017 | [基于SpringBoot+Vue的中小学课后服务选课与经费管理系统](https://github.com/shiyecoder/new-017-springboot-service-course-selection-funding) | [查看详情](https://github.com/shiyecoder/new-017-springboot-service-course-selection-funding) |
 | NEW-018 | [基于SpringBoot+Vue的在线一对一辅导匹配与课堂质量监控系统](https://github.com/shiyecoder/new-018-springboot-matching-classroom-quality-monitoring) | [查看详情](https://github.com/shiyecoder/new-018-springboot-matching-classroom-quality-monitoring) |
 | NEW-019 | [基于SpringBoot+Vue的教师职称评审材料流转与打分系统](https://github.com/shiyecoder/new-019-springboot-teacher-review-flow) | [查看详情](https://github.com/shiyecoder/new-019-springboot-teacher-review-flow) |
-| NEW-020 | [基于SpringBoot+Vue的校园心理预警与危机干预系统](catalog/new-01.md#p-new-020) | [查看详情](catalog/new-01.md#p-new-020) |
-| NEW-021 | [基于SpringBoot+Vue的即时零售门店拣货与骑手调度系统](catalog/new-01.md#p-new-021) | [查看详情](catalog/new-01.md#p-new-021) |
+| NEW-020 | [基于SpringBoot+Vue的校园心理预警与危机干预系统](https://github.com/shiyecoder/new-020-springboot-campus-psychology-warning) | [查看详情](https://github.com/shiyecoder/new-020-springboot-campus-psychology-warning) |
+| NEW-021 | [基于SpringBoot+Vue的即时零售门店拣货与骑手调度系统](https://github.com/shiyecoder/new-021-springboot-retail-store-dispatch) | [查看详情](https://github.com/shiyecoder/new-021-springboot-retail-store-dispatch) |
 | NEW-022 | [基于SpringBoot+Vue的社区团购团长管理与分佣结算系统](catalog/new-01.md#p-new-022) | [查看详情](catalog/new-01.md#p-new-022) |
 | NEW-023 | [基于SpringBoot+Vue的预制菜订购与冷链配送追溯系统](catalog/new-01.md#p-new-023) | [查看详情](catalog/new-01.md#p-new-023) |
 | NEW-024 | [基于SpringBoot+Vue的二手奢侈品鉴定与寄售交易系统](catalog/new-01.md#p-new-024) | [查看详情](catalog/new-01.md#p-new-024) |
