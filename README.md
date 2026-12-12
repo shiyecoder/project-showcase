@@ -210,8 +210,8 @@
 | A-066 | [基于SpringBoot+Vue的企业设备信息维护系统](https://github.com/shiyecoder/a-066-springboot-enterprise-equipment-maintenance) | [查看详情](https://github.com/shiyecoder/a-066-springboot-enterprise-equipment-maintenance) |
 | A-067 | [基于SpringBoot+Vue的企业进销存管理系统的设计与实现](https://github.com/shiyecoder/a-067-springboot-enterprise-inventory) | [查看详情](https://github.com/shiyecoder/a-067-springboot-enterprise-inventory) |
 | A-068 | [基于SpringBoot+Vue的住宅小区物业管理系统设计与](https://github.com/shiyecoder/a-068-springboot-neighborhood-property) | [查看详情](https://github.com/shiyecoder/a-068-springboot-neighborhood-property) |
-| A-069 | [基于SpringBoot+Vue的关于王者荣耀游戏论坛的网站管理系统](catalog/archive-03.md#p-a-069) | [查看详情](catalog/archive-03.md#p-a-069) |
-| A-070 | [基于SpringBoot+Vue的养殖基地出租管理系统的设计与实现](catalog/archive-03.md#p-a-070) | [查看详情](catalog/archive-03.md#p-a-070) |
+| A-069 | [基于SpringBoot+Vue的关于王者荣耀游戏论坛的网站管理系统](https://github.com/shiyecoder/a-069-springboot-game-forum) | [查看详情](https://github.com/shiyecoder/a-069-springboot-game-forum) |
+| A-070 | [基于SpringBoot+Vue的养殖基地出租管理系统的设计与实现](https://github.com/shiyecoder/a-070-springboot-breeding) | [查看详情](https://github.com/shiyecoder/a-070-springboot-breeding) |
 | A-071 | [基于SpringBoot+Vue的养生保健信息交流论坛的设计与实现](catalog/archive-03.md#p-a-071) | [查看详情](catalog/archive-03.md#p-a-071) |
 | A-072 | [基于springboot+vue的写作助手的设计与实现](catalog/archive-03.md#p-a-072) | [查看详情](catalog/archive-03.md#p-a-072) |
 | A-073 | [基于SpringBoot+Vue的农产品管理系统的设计与实现](catalog/archive-03.md#p-a-073) | [查看详情](catalog/archive-03.md#p-a-073) |
