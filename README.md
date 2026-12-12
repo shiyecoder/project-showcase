@@ -138,8 +138,8 @@
 | NEW-053 | [基于SpringBoot+Vue的飞盘俱乐部活动组织与组队系统](https://github.com/shiyecoder/new-053-springboot-club-activity) | [查看详情](https://github.com/shiyecoder/new-053-springboot-club-activity) |
 | NEW-054 | [基于SpringBoot+Vue的骑行俱乐部路线规划与安全打卡系统](https://github.com/shiyecoder/new-054-springboot-cycling-club-route-security-checkin) | [查看详情](https://github.com/shiyecoder/new-054-springboot-cycling-club-route-security-checkin) |
 | NEW-055 | [基于SpringBoot+Vue的马拉松赛事报名与成绩证书系统](https://github.com/shiyecoder/new-055-springboot-marathon-signup-score-certificate) | [查看详情](https://github.com/shiyecoder/new-055-springboot-marathon-signup-score-certificate) |
-| NEW-056 | [基于SpringBoot+Vue的滑雪场雪票与装备租赁系统](catalog/new-02.md#p-new-056) | [查看详情](catalog/new-02.md#p-new-056) |
-| NEW-058 | [基于SpringBoot+Vue的青少年体育培训考级与成长档案系统](catalog/new-02.md#p-new-058) | [查看详情](catalog/new-02.md#p-new-058) |
+| NEW-056 | [基于SpringBoot+Vue的滑雪场雪票与装备租赁系统](https://github.com/shiyecoder/new-056-springboot-equipment-rental) | [查看详情](https://github.com/shiyecoder/new-056-springboot-equipment-rental) |
+| NEW-058 | [基于SpringBoot+Vue的青少年体育培训考级与成长档案系统](https://github.com/shiyecoder/new-058-springboot-sports-training-grade-exam-growth) | [查看详情](https://github.com/shiyecoder/new-058-springboot-sports-training-grade-exam-growth) |
 | NEW-059 | [基于SpringBoot+Vue的电竞馆机位预约与赛事组织系统](catalog/new-02.md#p-new-059) | [查看详情](catalog/new-02.md#p-new-059) |
 | NEW-061 | [基于SpringBoot+Vue的企业费用报销与预算控制系统](catalog/new-02.md#p-new-061) | [查看详情](catalog/new-02.md#p-new-061) |
 | A-001 | [基于Django+Spark的医药数据分析系统的设计与实现](catalog/archive-01.md#p-a-001) | [查看详情](catalog/archive-01.md#p-a-001) |
