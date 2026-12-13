@@ -248,8 +248,8 @@
 | A-104 | [基于SpringBoot+Vue的大学生心理健康测评与分析系统的设计与实现](https://github.com/shiyecoder/a-104-springboot-student-psychology-health-assessment-analysis) | [查看详情](https://github.com/shiyecoder/a-104-springboot-student-psychology-health-assessment-analysis) |
 | A-105 | [基于SpringBoot+Vue的天天小吃美食网站设计与开发](https://github.com/shiyecoder/a-105-springboot-food) | [查看详情](https://github.com/shiyecoder/a-105-springboot-food) |
 | A-106 | [基于SpringBoot+Vue的天气大屏](https://github.com/shiyecoder/a-106-springboot-weather-dashboard) | [查看详情](https://github.com/shiyecoder/a-106-springboot-weather-dashboard) |
-| A-107 | [基于SpringBoot+Vue的学习系统的设计与实现](catalog/archive-04.md#p-a-107) | [查看详情](catalog/archive-04.md#p-a-107) |
-| A-108 | [基于SpringBoot+Vue的学生作业管理和抄袭检测系统](catalog/archive-04.md#p-a-108) | [查看详情](catalog/archive-04.md#p-a-108) |
+| A-107 | [基于SpringBoot+Vue的学习系统的设计与实现](https://github.com/shiyecoder/a-107-springboot-learning) | [查看详情](https://github.com/shiyecoder/a-107-springboot-learning) |
+| A-108 | [基于SpringBoot+Vue的学生作业管理和抄袭检测系统](https://github.com/shiyecoder/a-108-springboot-student-homework-detection) | [查看详情](https://github.com/shiyecoder/a-108-springboot-student-homework-detection) |
 | A-109 | [基于SpringBoot+Vue的学生宿舍管理系统](catalog/archive-04.md#p-a-109) | [查看详情](catalog/archive-04.md#p-a-109) |
 | A-110 | [基于SpringBoot+Vue的学生宿舍管理系统的安全设计与实现](catalog/archive-04.md#p-a-110) | [查看详情](catalog/archive-04.md#p-a-110) |
 | A-111 | [基于SpringBoot+Vue的学生社团管理系统的设计与实现](catalog/archive-04.md#p-a-111) | [查看详情](catalog/archive-04.md#p-a-111) |
