@@ -230,8 +230,8 @@
 | A-086 | [基于SpringBoot+vue的在线商城系统的设计与实现](https://github.com/shiyecoder/a-086-springboot-online-mall) | [查看详情](https://github.com/shiyecoder/a-086-springboot-online-mall) |
 | A-087 | [基于SpringBoot+Vue的在线点餐系统](https://github.com/shiyecoder/a-087-springboot-ordering) | [查看详情](https://github.com/shiyecoder/a-087-springboot-ordering) |
 | A-088 | [基于SpringBoot+Vue的在线编程与自动判题系统的设计与实现](https://github.com/shiyecoder/a-088-springboot-programming-judging) | [查看详情](https://github.com/shiyecoder/a-088-springboot-programming-judging) |
-| A-089 | [基于SpringBoot+Vue的在线考试](catalog/archive-03.md#p-a-089) | [查看详情](catalog/archive-03.md#p-a-089) |
-| A-090 | [基于SpringBoot+Vue的在线考试系统](catalog/archive-03.md#p-a-090) | [查看详情](catalog/archive-03.md#p-a-090) |
+| A-089 | [基于SpringBoot+Vue的在线考试](https://github.com/shiyecoder/a-089-springboot-exam) | [查看详情](https://github.com/shiyecoder/a-089-springboot-exam) |
+| A-090 | [基于SpringBoot+Vue的在线考试系统](https://github.com/shiyecoder/a-090-springboot-exam) | [查看详情](https://github.com/shiyecoder/a-090-springboot-exam) |
 | A-091 | [基于SpringBoot+Vue的在线课程学习平台设计与实现](catalog/archive-04.md#p-a-091) | [查看详情](catalog/archive-04.md#p-a-091) |
 | A-092 | [基于SpringBoot+Vue的在线陪诊预约系统的设计与实现](catalog/archive-04.md#p-a-092) | [查看详情](catalog/archive-04.md#p-a-092) |
 | A-093 | [基于SpringBoot+Vue的在线音乐网站设计与实现](catalog/archive-04.md#p-a-093) | [查看详情](catalog/archive-04.md#p-a-093) |
