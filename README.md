@@ -344,8 +344,8 @@
 | A-200 | [基于SpringBoot+Vue的身体健康信息管理系统的设计与实现](https://github.com/shiyecoder/a-200-springboot-health) | [查看详情](https://github.com/shiyecoder/a-200-springboot-health) |
 | A-201 | [基于SpringBoot+Vue的车辆管理信息系统的设计与实现](https://github.com/shiyecoder/a-201-springboot-vehicle) | [查看详情](https://github.com/shiyecoder/a-201-springboot-vehicle) |
 | A-202 | [基于SpringBoot+Vue的轻量化班级作业提交与反馈系统设计与实现](https://github.com/shiyecoder/a-202-springboot-class-homework-submission) | [查看详情](https://github.com/shiyecoder/a-202-springboot-class-homework-submission) |
-| A-203 | [基于SpringBoot+Vue的郑州经贸学院作业管理系统](catalog/archive-07.md#p-a-203) | [查看详情](catalog/archive-07.md#p-a-203) |
-| A-204 | [基于SpringBoot+Vue的野草体育俱乐部管理平台的设计与实现](catalog/archive-07.md#p-a-204) | [查看详情](catalog/archive-07.md#p-a-204) |
+| A-203 | [基于SpringBoot+Vue的郑州经贸学院作业管理系统](https://github.com/shiyecoder/a-203-springboot-homework) | [查看详情](https://github.com/shiyecoder/a-203-springboot-homework) |
+| A-204 | [基于SpringBoot+Vue的野草体育俱乐部管理平台的设计与实现](https://github.com/shiyecoder/a-204-springboot-sports-club) | [查看详情](https://github.com/shiyecoder/a-204-springboot-sports-club) |
 | A-205 | [基于SpringBoot+Vue的闲置交易系统的设计与实现](catalog/archive-07.md#p-a-205) | [查看详情](catalog/archive-07.md#p-a-205) |
 | A-206 | [基于SpringBoot+Vue的面向大学生情感倾诉的平台设计与实现](catalog/archive-07.md#p-a-206) | [查看详情](catalog/archive-07.md#p-a-206) |
 | A-207 | [基于SpringBoot+Vue的面向高校网络舆情监控与情感分析系统的设计与实现](catalog/archive-07.md#p-a-207) | [查看详情](catalog/archive-07.md#p-a-207) |
