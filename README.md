@@ -364,8 +364,8 @@
 | A-220 | [基于SpringBoot+微信小程序的动物救助系统的设计与实现](https://github.com/shiyecoder/a-220-miniprogram-wechat-animal-rescue) | [查看详情](https://github.com/shiyecoder/a-220-miniprogram-wechat-animal-rescue) |
 | A-221 | [基于SpringBoot+微信小程序的外卖点餐系统](https://github.com/shiyecoder/a-221-miniprogram-wechat) | [查看详情](https://github.com/shiyecoder/a-221-miniprogram-wechat) |
 | A-222 | [基于SpringBoot+微信小程序的家校社管理系统](https://github.com/shiyecoder/a-222-miniprogram-wechat-home-school) | [查看详情](https://github.com/shiyecoder/a-222-miniprogram-wechat-home-school) |
-| A-223 | [基于SpringBoot+微信小程序的帮一帮志愿者系统的设计与实现](catalog/archive-08.md#p-a-223) | [查看详情](catalog/archive-08.md#p-a-223) |
-| A-224 | [基于SpringBoot+微信小程序的干洗店线上服务平台的设计与开发](catalog/archive-08.md#p-a-224) | [查看详情](catalog/archive-08.md#p-a-224) |
+| A-223 | [基于SpringBoot+微信小程序的帮一帮志愿者系统的设计与实现](https://github.com/shiyecoder/a-223-miniprogram-wechat-volunteer) | [查看详情](https://github.com/shiyecoder/a-223-miniprogram-wechat-volunteer) |
+| A-224 | [基于SpringBoot+微信小程序的干洗店线上服务平台的设计与开发](https://github.com/shiyecoder/a-224-miniprogram-wechat) | [查看详情](https://github.com/shiyecoder/a-224-miniprogram-wechat) |
 | A-225 | [基于SpringBoot+微信小程序的心情驿站](catalog/archive-08.md#p-a-225) | [查看详情](catalog/archive-08.md#p-a-225) |
 | A-226 | [基于SpringBoot+微信小程序的无人零售店管理系统的设计与实现](catalog/archive-08.md#p-a-226) | [查看详情](catalog/archive-08.md#p-a-226) |
 | A-227 | [基于SpringBoot+微信小程序的晨间餐饮管理系统的设计与实现](catalog/archive-08.md#p-a-227) | [查看详情](catalog/archive-08.md#p-a-227) |
