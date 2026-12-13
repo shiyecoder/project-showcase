@@ -258,8 +258,8 @@
 | A-114 | [基于SpringBoot+Vue的实时通信系统](https://github.com/shiyecoder/a-114-springboot-communication) | [查看详情](https://github.com/shiyecoder/a-114-springboot-communication) |
 | A-115 | [基于SpringBoot+Vue的实验室管理系统的设计与实现](https://github.com/shiyecoder/a-115-springboot-laboratory) | [查看详情](https://github.com/shiyecoder/a-115-springboot-laboratory) |
 | A-116 | [基于SpringBoot+Vue的宠物之家管理系统设计与实现](https://github.com/shiyecoder/a-116-springboot-pet) | [查看详情](https://github.com/shiyecoder/a-116-springboot-pet) |
-| A-117 | [基于SpringBoot+Vue的宠物寄养平台的设计与实现](catalog/archive-04.md#p-a-117) | [查看详情](catalog/archive-04.md#p-a-117) |
-| A-118 | [基于SpringBoot+Vue的宠物用品在线订购系统的设计与实现](catalog/archive-04.md#p-a-118) | [查看详情](catalog/archive-04.md#p-a-118) |
+| A-117 | [基于SpringBoot+Vue的宠物寄养平台的设计与实现](https://github.com/shiyecoder/a-117-springboot-pet-boarding) | [查看详情](https://github.com/shiyecoder/a-117-springboot-pet-boarding) |
+| A-118 | [基于SpringBoot+Vue的宠物用品在线订购系统的设计与实现](https://github.com/shiyecoder/a-118-springboot-pet-ordering) | [查看详情](https://github.com/shiyecoder/a-118-springboot-pet-ordering) |
 | A-119 | [基于SpringBoot+Vue的宠物领养管理系统](catalog/archive-04.md#p-a-119) | [查看详情](catalog/archive-04.md#p-a-119) |
 | A-120 | [基于SpringBoot+Vue的宠物领养管理系统（二）](catalog/archive-04.md#p-a-120) | [查看详情](catalog/archive-04.md#p-a-120) |
 | A-121 | [基于SpringBoot+Vue的家具购买系统的设计与实现](catalog/archive-05.md#p-a-121) | [查看详情](catalog/archive-05.md#p-a-121) |
