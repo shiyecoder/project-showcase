@@ -354,8 +354,8 @@
 | A-210 | [基于SpringBoot+Vue的高中教学效果评价系统设计与实现](https://github.com/shiyecoder/a-210-springboot-evaluation) | [查看详情](https://github.com/shiyecoder/a-210-springboot-evaluation) |
 | A-211 | [基于SpringBoot+Vue的高校毕业论文管理系统](https://github.com/shiyecoder/a-211-springboot-college-thesis) | [查看详情](https://github.com/shiyecoder/a-211-springboot-college-thesis) |
 | A-212 | [基于SpringBoot+Vue的高校社团活动管理平台设计与实现](https://github.com/shiyecoder/a-212-springboot-college-club-activity) | [查看详情](https://github.com/shiyecoder/a-212-springboot-college-club-activity) |
-| A-213 | [基于SpringBoot+Vue的高校自习室预约管理系统的设计与实现](catalog/archive-08.md#p-a-213) | [查看详情](catalog/archive-08.md#p-a-213) |
-| A-214 | [基于SpringBoot+Vue的高考志愿推荐系统设计与实现](catalog/archive-08.md#p-a-214) | [查看详情](catalog/archive-08.md#p-a-214) |
+| A-213 | [基于SpringBoot+Vue的高校自习室预约管理系统的设计与实现](https://github.com/shiyecoder/a-213-springboot-college-study-room-appointment) | [查看详情](https://github.com/shiyecoder/a-213-springboot-college-study-room-appointment) |
+| A-214 | [基于SpringBoot+Vue的高考志愿推荐系统设计与实现](https://github.com/shiyecoder/a-214-springboot-college-entrance-volunteer-recommendation) | [查看详情](https://github.com/shiyecoder/a-214-springboot-college-entrance-volunteer-recommendation) |
 | A-215 | [基于SpringBoot+Vue的鲜管家生鲜冷链电商平台设计与实现](catalog/archive-08.md#p-a-215) | [查看详情](catalog/archive-08.md#p-a-215) |
 | A-216 | [基于SpringBoot+Vue的鲜花商城](catalog/archive-08.md#p-a-216) | [查看详情](catalog/archive-08.md#p-a-216) |
 | A-217 | [基于SpringBoot+微信小程序的中小学课后服务预约与管理系统功能设计文档](catalog/archive-08.md#p-a-217) | [查看详情](catalog/archive-08.md#p-a-217) |
