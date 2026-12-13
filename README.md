@@ -232,14 +232,14 @@
 | A-088 | [基于SpringBoot+Vue的在线编程与自动判题系统的设计与实现](https://github.com/shiyecoder/a-088-springboot-programming-judging) | [查看详情](https://github.com/shiyecoder/a-088-springboot-programming-judging) |
 | A-089 | [基于SpringBoot+Vue的在线考试](https://github.com/shiyecoder/a-089-springboot-exam) | [查看详情](https://github.com/shiyecoder/a-089-springboot-exam) |
 | A-090 | [基于SpringBoot+Vue的在线考试系统](https://github.com/shiyecoder/a-090-springboot-exam) | [查看详情](https://github.com/shiyecoder/a-090-springboot-exam) |
-| A-091 | [基于SpringBoot+Vue的在线课程学习平台设计与实现](catalog/archive-04.md#p-a-091) | [查看详情](catalog/archive-04.md#p-a-091) |
-| A-092 | [基于SpringBoot+Vue的在线陪诊预约系统的设计与实现](catalog/archive-04.md#p-a-092) | [查看详情](catalog/archive-04.md#p-a-092) |
-| A-093 | [基于SpringBoot+Vue的在线音乐网站设计与实现](catalog/archive-04.md#p-a-093) | [查看详情](catalog/archive-04.md#p-a-093) |
-| A-094 | [基于SpringBoot+Vue的基于spring boot高校学生课程选择管理系统](catalog/archive-04.md#p-a-094) | [查看详情](catalog/archive-04.md#p-a-094) |
-| A-095 | [基于SpringBoot+Vue的基于SpringBoot+vue.js养老管理系统](catalog/archive-04.md#p-a-095) | [查看详情](catalog/archive-04.md#p-a-095) |
-| A-096 | [基于SpringBoot+Vue的基于SpringBoot+Vue高考志愿填报系统](catalog/archive-04.md#p-a-096) | [查看详情](catalog/archive-04.md#p-a-096) |
-| A-097 | [基于SpringBoot+Vue的基于SpringBoot制造企业保密管理体系构建](catalog/archive-04.md#p-a-097) | [查看详情](catalog/archive-04.md#p-a-097) |
-| A-098 | [基于SpringBoot+Vue的基于springboot海博锐斯羽毛球俱乐部管理信息系统分析与设计](catalog/archive-04.md#p-a-098) | [查看详情](catalog/archive-04.md#p-a-098) |
+| A-091 | [基于SpringBoot+Vue的在线课程学习平台设计与实现](https://github.com/shiyecoder/a-091-springboot-course-learning) | [查看详情](https://github.com/shiyecoder/a-091-springboot-course-learning) |
+| A-092 | [基于SpringBoot+Vue的在线陪诊预约系统的设计与实现](https://github.com/shiyecoder/a-092-springboot-appointment) | [查看详情](https://github.com/shiyecoder/a-092-springboot-appointment) |
+| A-093 | [基于SpringBoot+Vue的在线音乐网站设计与实现](https://github.com/shiyecoder/a-093-springboot-online-music) | [查看详情](https://github.com/shiyecoder/a-093-springboot-online-music) |
+| A-094 | [基于SpringBoot+Vue的基于spring boot高校学生课程选择管理系统](https://github.com/shiyecoder/a-094-springboot-college-student-course) | [查看详情](https://github.com/shiyecoder/a-094-springboot-college-student-course) |
+| A-095 | [基于SpringBoot+Vue的基于SpringBoot+vue.js养老管理系统](https://github.com/shiyecoder/a-095-springboot-elderly) | [查看详情](https://github.com/shiyecoder/a-095-springboot-elderly) |
+| A-096 | [基于SpringBoot+Vue的基于SpringBoot+Vue高考志愿填报系统](https://github.com/shiyecoder/a-096-springboot-college-entrance-volunteer) | [查看详情](https://github.com/shiyecoder/a-096-springboot-college-entrance-volunteer) |
+| A-097 | [基于SpringBoot+Vue的基于SpringBoot制造企业保密管理体系构建](https://github.com/shiyecoder/a-097-springboot-manufacturing-enterprise-confidentiality) | [查看详情](https://github.com/shiyecoder/a-097-springboot-manufacturing-enterprise-confidentiality) |
+| A-098 | [基于SpringBoot+Vue的基于springboot海博锐斯羽毛球俱乐部管理信息系统分析与设计](https://github.com/shiyecoder/a-098-springboot-badminton-club-analysis) | [查看详情](https://github.com/shiyecoder/a-098-springboot-badminton-club-analysis) |
 | A-099 | [基于SpringBoot+Vue的基于springboot电子宠物社区设计与实现](catalog/archive-04.md#p-a-099) | [查看详情](catalog/archive-04.md#p-a-099) |
 | A-100 | [基于SpringBoot+Vue的基于springboot菜谱点评系统](catalog/archive-04.md#p-a-100) | [查看详情](catalog/archive-04.md#p-a-100) |
 | A-101 | [基于SpringBoot+Vue的堤防工程文档管理系统](catalog/archive-04.md#p-a-101) | [查看详情](catalog/archive-04.md#p-a-101) |
