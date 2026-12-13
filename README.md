@@ -268,8 +268,8 @@
 | A-124 | [基于SpringBoot+Vue的工业数据跨平台共享接口设计与实现](https://github.com/shiyecoder/a-124-springboot-sharing) | [查看详情](https://github.com/shiyecoder/a-124-springboot-sharing) |
 | A-125 | [基于SpringBoot+Vue的希望小学校园运动健康系统设计](https://github.com/shiyecoder/a-125-springboot-campus-health) | [查看详情](https://github.com/shiyecoder/a-125-springboot-campus-health) |
 | A-126 | [基于SpringBoot+Vue的广科大社团活动管理系统设计与实现](https://github.com/shiyecoder/a-126-springboot-university-club-activity) | [查看详情](https://github.com/shiyecoder/a-126-springboot-university-club-activity) |
-| A-127 | [基于SpringBoot+Vue的开封水务预定与配送管理信息系统的设计与实现](catalog/archive-05.md#p-a-127) | [查看详情](catalog/archive-05.md#p-a-127) |
-| A-128 | [基于SpringBoot+Vue的心晴校园](catalog/archive-05.md#p-a-128) | [查看详情](catalog/archive-05.md#p-a-128) |
+| A-127 | [基于SpringBoot+Vue的开封水务预定与配送管理信息系统的设计与实现](https://github.com/shiyecoder/a-127-springboot-delivery) | [查看详情](https://github.com/shiyecoder/a-127-springboot-delivery) |
+| A-128 | [基于SpringBoot+Vue的心晴校园](https://github.com/shiyecoder/a-128-springboot-campus) | [查看详情](https://github.com/shiyecoder/a-128-springboot-campus) |
 | A-129 | [基于SpringBoot+Vue的心理咨询师考试报名网站](catalog/archive-05.md#p-a-129) | [查看详情](catalog/archive-05.md#p-a-129) |
 | A-130 | [基于SpringBoot+Vue的房屋租赁管理系统的设计与实现](catalog/archive-05.md#p-a-130) | [查看详情](catalog/archive-05.md#p-a-130) |
 | A-131 | [基于SpringBoot+Vue的手办交易全流程与社群互动一体化平台](catalog/archive-05.md#p-a-131) | [查看详情](catalog/archive-05.md#p-a-131) |
