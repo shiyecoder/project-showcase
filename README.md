@@ -334,8 +334,8 @@
 | A-190 | [基于SpringBoot+Vue的考研资料分享与备考计划管理系统](https://github.com/shiyecoder/a-190-springboot-postgraduate-plan) | [查看详情](https://github.com/shiyecoder/a-190-springboot-postgraduate-plan) |
 | A-191 | [基于SpringBoot+Vue的育婴商场系统](https://github.com/shiyecoder/a-191-springboot-baby-mall) | [查看详情](https://github.com/shiyecoder/a-191-springboot-baby-mall) |
 | A-192 | [基于SpringBoot+Vue的药品订购系统的设计与实现](https://github.com/shiyecoder/a-192-springboot-medicine-ordering) | [查看详情](https://github.com/shiyecoder/a-192-springboot-medicine-ordering) |
-| A-193 | [基于SpringBoot+Vue的藏毯销售平台](catalog/archive-07.md#p-a-193) | [查看详情](catalog/archive-07.md#p-a-193) |
-| A-194 | [基于SpringBoot+Vue的警用装备台账管理系统设计与实现](catalog/archive-07.md#p-a-194) | [查看详情](catalog/archive-07.md#p-a-194) |
+| A-193 | [基于SpringBoot+Vue的藏毯销售平台](https://github.com/shiyecoder/a-193-springboot-tibetan-carpet-sales) | [查看详情](https://github.com/shiyecoder/a-193-springboot-tibetan-carpet-sales) |
+| A-194 | [基于SpringBoot+Vue的警用装备台账管理系统设计与实现](https://github.com/shiyecoder/a-194-springboot-police-equipment-ledger) | [查看详情](https://github.com/shiyecoder/a-194-springboot-police-equipment-ledger) |
 | A-195 | [基于SpringBoot+Vue的计科学院学生竞赛信息系统的开发与设计](catalog/archive-07.md#p-a-195) | [查看详情](catalog/archive-07.md#p-a-195) |
 | A-196 | [基于SpringBoot+Vue的论坛网站](catalog/archive-07.md#p-a-196) | [查看详情](catalog/archive-07.md#p-a-196) |
 | A-197 | [基于SpringBoot+Vue的设施农业智慧生产大数据平台的设计与实现](catalog/archive-07.md#p-a-197) | [查看详情](catalog/archive-07.md#p-a-197) |
