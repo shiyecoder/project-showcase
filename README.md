@@ -390,8 +390,8 @@
 | A-246 | [基于SpringBoot+微信小程序的融合碳积分与绿色消费导向的校园订餐系统设计与实现](https://github.com/shiyecoder/a-246-miniprogram-wechat-carbon-points-green-campus) | [查看详情](https://github.com/shiyecoder/a-246-miniprogram-wechat-carbon-points-green-campus) |
 | A-247 | [基于SpringBoot+微信小程序的警务培训管理平台设计与实现](https://github.com/shiyecoder/a-247-miniprogram-wechat-police-training) | [查看详情](https://github.com/shiyecoder/a-247-miniprogram-wechat-police-training) |
 | A-248 | [基于SpringBoot+微信小程序的语言学习闯关小程序的设计与实现](https://github.com/shiyecoder/a-248-miniprogram-wechat-learning) | [查看详情](https://github.com/shiyecoder/a-248-miniprogram-wechat-learning) |
-| A-249 | [基于SpringBoot+微信小程序的饮食健康与管理系统的设计与实现](catalog/archive-09.md#p-a-249) | [查看详情](catalog/archive-09.md#p-a-249) |
-| A-250 | [基于SpringBoot的学生成绩管理系统的设计与实现](catalog/archive-09.md#p-a-250) | [查看详情](catalog/archive-09.md#p-a-250) |
+| A-249 | [基于SpringBoot+微信小程序的饮食健康与管理系统的设计与实现](https://github.com/shiyecoder/a-249-miniprogram-wechat-health) | [查看详情](https://github.com/shiyecoder/a-249-miniprogram-wechat-health) |
+| A-250 | [基于SpringBoot的学生成绩管理系统的设计与实现](https://github.com/shiyecoder/a-250-springboot-student-score) | [查看详情](https://github.com/shiyecoder/a-250-springboot-student-score) |
 | A-251 | [基于SpringBoot的西夏王陵景点信息管理系统](catalog/archive-09.md#p-a-251) | [查看详情](catalog/archive-09.md#p-a-251) |
 | A-252 | [基于SSM的企业办公用品申领管理系统设计与实现](catalog/archive-09.md#p-a-252) | [查看详情](catalog/archive-09.md#p-a-252) |
 | A-253 | [基于Vue的企业合同质量检测智能审核系统](catalog/archive-09.md#p-a-253) | [查看详情](catalog/archive-09.md#p-a-253) |
