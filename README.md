@@ -392,9 +392,9 @@
 | A-248 | [基于SpringBoot+微信小程序的语言学习闯关小程序的设计与实现](https://github.com/shiyecoder/a-248-miniprogram-wechat-learning) | [查看详情](https://github.com/shiyecoder/a-248-miniprogram-wechat-learning) |
 | A-249 | [基于SpringBoot+微信小程序的饮食健康与管理系统的设计与实现](https://github.com/shiyecoder/a-249-miniprogram-wechat-health) | [查看详情](https://github.com/shiyecoder/a-249-miniprogram-wechat-health) |
 | A-250 | [基于SpringBoot的学生成绩管理系统的设计与实现](https://github.com/shiyecoder/a-250-springboot-student-score) | [查看详情](https://github.com/shiyecoder/a-250-springboot-student-score) |
-| A-251 | [基于SpringBoot的西夏王陵景点信息管理系统](catalog/archive-09.md#p-a-251) | [查看详情](catalog/archive-09.md#p-a-251) |
-| A-252 | [基于SSM的企业办公用品申领管理系统设计与实现](catalog/archive-09.md#p-a-252) | [查看详情](catalog/archive-09.md#p-a-252) |
-| A-253 | [基于Vue的企业合同质量检测智能审核系统](catalog/archive-09.md#p-a-253) | [查看详情](catalog/archive-09.md#p-a-253) |
-| A-254 | [基于微信小程序的二手交易平台的设计与实现](catalog/archive-09.md#p-a-254) | [查看详情](catalog/archive-09.md#p-a-254) |
-| A-255 | [基于微信小程序的单词记忆智能辅助小程序](catalog/archive-09.md#p-a-255) | [查看详情](catalog/archive-09.md#p-a-255) |
-| A-256 | [基于微信小程序的周边收藏社交平台](catalog/archive-09.md#p-a-256) | [查看详情](catalog/archive-09.md#p-a-256) |
+| A-251 | [基于SpringBoot的西夏王陵景点信息管理系统](https://github.com/shiyecoder/a-251-springboot-mausoleum-scenic) | [查看详情](https://github.com/shiyecoder/a-251-springboot-mausoleum-scenic) |
+| A-252 | [基于SSM的企业办公用品申领管理系统设计与实现](https://github.com/shiyecoder/a-252-ssm-enterprise-office-requisition) | [查看详情](https://github.com/shiyecoder/a-252-ssm-enterprise-office-requisition) |
+| A-253 | [基于Vue的企业合同质量检测智能审核系统](https://github.com/shiyecoder/a-253-vue-enterprise-contract-quality-detection-audit) | [查看详情](https://github.com/shiyecoder/a-253-vue-enterprise-contract-quality-detection-audit) |
+| A-254 | [基于微信小程序的二手交易平台的设计与实现](https://github.com/shiyecoder/a-254-miniprogram-wechat-secondhand-trading) | [查看详情](https://github.com/shiyecoder/a-254-miniprogram-wechat-secondhand-trading) |
+| A-255 | [基于微信小程序的单词记忆智能辅助小程序](https://github.com/shiyecoder/a-255-miniprogram-wechat) | [查看详情](https://github.com/shiyecoder/a-255-miniprogram-wechat) |
+| A-256 | [基于微信小程序的周边收藏社交平台](https://github.com/shiyecoder/a-256-miniprogram-wechat-merchandise-collection-social) | [查看详情](https://github.com/shiyecoder/a-256-miniprogram-wechat-merchandise-collection-social) |
